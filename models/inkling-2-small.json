@@ -247,7 +247,7 @@
    "repo": "bartowski/Inkling-2-Small-GGUF",
    "url": "https://huggingface.co/bartowski/Inkling-2-Small-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "Q3_K_S",
    "bits": 3.57,
    "size_gb": 265.02,
    "size_bytes": 265021547200,
@@ -260,7 +260,7 @@
    "repo": "bartowski/Inkling-2-Small-GGUF",
    "url": "https://huggingface.co/bartowski/Inkling-2-Small-GGUF",
    "format": "gguf",
-   "label": "Q3_K_S",
+   "label": "IQ3_XS",
    "bits": 3.57,
    "size_gb": 265.02,
    "size_bytes": 265021547200,
@@ -558,6 +558,6 @@
   "last_checked": "2026-11-21T10:52:58.242444+00:00",
   "last_changed": "2026-11-14T10:03:56.404377+00:00"
  },
- "generated_at": "2026-11-28T11:35:56+00:00",
- "sha": "d12c3ebc25394a3a"
+ "generated_at": "2026-11-29T11:46:35+00:00",
+ "sha": "0edbea4f63349a29"
 }
