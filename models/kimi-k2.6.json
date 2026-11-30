@@ -1,7 +1,7 @@
 {
  "schema": "llm-sizer/models v1",
  "id": "kimi-k2.6",
- "name": "Kimi K2.6",
+ "name": "Kimi-K2.6",
  "provider": "moonshotai",
  "hf_repo": "moonshotai/Kimi-K2.6",
  "url": "https://huggingface.co/moonshotai/Kimi-K2.6",
@@ -29,9 +29,9 @@
   "custom_code",
   "eval-results"
  ],
- "featured": true,
- "tier": "frontier",
- "rank": 21,
+ "featured": false,
+ "tier": null,
+ "rank": null,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
@@ -365,9 +365,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:28:48.095518+00:00",
-  "last_checked": "2026-11-29T11:46:11.830344+00:00",
+  "last_checked": "2026-11-30T13:20:48.672569+00:00",
   "last_changed": "2026-09-02T20:28:48.095518+00:00"
  },
- "generated_at": "2026-11-29T11:46:35+00:00",
- "sha": "e45bcc0e6b16979c"
+ "generated_at": "2026-11-30T13:20:57+00:00",
+ "sha": "b5488784e044c9af"
 }

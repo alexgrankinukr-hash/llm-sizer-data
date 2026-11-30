@@ -29,9 +29,9 @@
   "eval-results",
   "endpoints_compatible"
  ],
- "featured": true,
- "tier": "frontier",
- "rank": 20,
+ "featured": false,
+ "tier": null,
+ "rank": null,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
@@ -345,19 +345,6 @@
    "first_seen": "2026-09-02"
   },
   {
-   "repo": "zai-org/GLM-5.2-FP8",
-   "url": "https://huggingface.co/zai-org/GLM-5.2-FP8",
-   "format": "safetensors",
-   "label": "FP8",
-   "bits": 8.02,
-   "size_gb": 755.63,
-   "size_bytes": 755632050320,
-   "quantizer": "official",
-   "file_count": 141,
-   "qat": false,
-   "first_seen": "2026-09-02"
-  },
-  {
    "repo": "unsloth/GLM-5.2-FP8",
    "url": "https://huggingface.co/unsloth/GLM-5.2-FP8",
    "format": "safetensors",
@@ -366,6 +353,19 @@
    "size_gb": 755.63,
    "size_bytes": 755632050320,
    "quantizer": "unsloth",
+   "file_count": 141,
+   "qat": false,
+   "first_seen": "2026-09-02"
+  },
+  {
+   "repo": "zai-org/GLM-5.2-FP8",
+   "url": "https://huggingface.co/zai-org/GLM-5.2-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.02,
+   "size_gb": 755.63,
+   "size_bytes": 755632050320,
+   "quantizer": "official",
    "file_count": 141,
    "qat": false,
    "first_seen": "2026-09-02"
@@ -461,9 +461,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:29:51.274032+00:00",
-  "last_checked": "2026-11-29T11:46:20.715360+00:00",
+  "last_checked": "2026-11-30T13:20:55.217639+00:00",
   "last_changed": "2026-09-02T20:29:51.274032+00:00"
  },
- "generated_at": "2026-11-29T11:46:35+00:00",
- "sha": "5a371fb6653ac4d5"
+ "generated_at": "2026-11-30T13:20:57+00:00",
+ "sha": "c27328fe9e6b3753"
 }
