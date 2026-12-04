@@ -413,19 +413,6 @@
    "first_seen": "2026-09-02"
   },
   {
-   "repo": "unsloth/Llama-4-Maverick-17B-128E-Instruct-FP8",
-   "url": "https://huggingface.co/unsloth/Llama-4-Maverick-17B-128E-Instruct-FP8",
-   "format": "safetensors",
-   "label": "FP8",
-   "bits": 8.3,
-   "size_gb": 416.76,
-   "size_bytes": 416755504016,
-   "quantizer": "unsloth",
-   "file_count": 84,
-   "qat": false,
-   "first_seen": "2026-09-02"
-  },
-  {
    "repo": "meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
    "url": "https://huggingface.co/meta-llama/Llama-4-Maverick-17B-128E-Instruct-FP8",
    "format": "safetensors",
@@ -434,6 +421,19 @@
    "size_gb": 416.76,
    "size_bytes": 416755504016,
    "quantizer": "official",
+   "file_count": 84,
+   "qat": false,
+   "first_seen": "2026-09-02"
+  },
+  {
+   "repo": "unsloth/Llama-4-Maverick-17B-128E-Instruct-FP8",
+   "url": "https://huggingface.co/unsloth/Llama-4-Maverick-17B-128E-Instruct-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.3,
+   "size_gb": 416.76,
+   "size_bytes": 416755504016,
+   "quantizer": "unsloth",
    "file_count": 84,
    "qat": false,
    "first_seen": "2026-09-02"
@@ -516,9 +516,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:30:43.803720+00:00",
-  "last_checked": "2026-12-03T01:58:41.576082+00:00",
+  "last_checked": "2026-12-04T04:06:36.353555+00:00",
   "last_changed": "2026-09-02T20:30:43.803720+00:00"
  },
- "generated_at": "2026-12-03T01:58:57+00:00",
- "sha": "510c81560983f732"
+ "generated_at": "2026-12-04T04:06:50+00:00",
+ "sha": "1f3290c904f34fbe"
 }
