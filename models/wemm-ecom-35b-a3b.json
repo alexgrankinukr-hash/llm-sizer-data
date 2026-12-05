@@ -270,7 +270,7 @@
    "repo": "bartowski/WeMM-Ecom-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/WeMM-Ecom-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "IQ4_NL",
+   "label": "Q4_K_M",
    "bits": 5.09,
    "size_gb": 22.32,
    "size_bytes": 22318513088,
@@ -283,7 +283,7 @@
    "repo": "bartowski/WeMM-Ecom-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/WeMM-Ecom-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "IQ4_NL",
    "bits": 5.09,
    "size_gb": 22.32,
    "size_bytes": 22318513088,
@@ -435,6 +435,6 @@
   "last_checked": "2026-11-28T11:35:52.396464+00:00",
   "last_changed": "2026-11-28T11:35:52.396464+00:00"
  },
- "generated_at": "2026-12-04T04:06:50+00:00",
- "sha": "f1ca52c5c313167d"
+ "generated_at": "2026-12-05T11:44:30+00:00",
+ "sha": "a10bfeaca44476c4"
 }

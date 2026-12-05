@@ -65,7 +65,7 @@
   "moe_intermediate": 3072,
   "moe_layers": 92,
   "accel_mtp": false,
-  "accel_dflash_repo": null,
+  "accel_dflash_repo": "modal-labs/Kimi-K3.1-Pro-DFlash2",
   "accel_dspark_repo": "RedHatAI/Kimi-K3.1-Pro-DSpark",
   "conventional_assumed": false,
   "source": "config",
@@ -101,14 +101,14 @@
  },
  "special_builds": [],
  "drafts": {
-  "dflash": null,
+  "dflash": "modal-labs/Kimi-K3.1-Pro-DFlash2",
   "dspark": "RedHatAI/Kimi-K3.1-Pro-DSpark"
  },
  "timestamps": {
   "first_seen": "2026-11-29T21:56:47.637175+00:00",
-  "last_checked": "2026-12-04T04:06:05.144099+00:00",
+  "last_checked": "2026-12-05T11:44:01.851064+00:00",
   "last_changed": "2026-11-29T21:56:47.637175+00:00"
  },
- "generated_at": "2026-12-04T04:06:50+00:00",
- "sha": "f65dbe6e2e7a909d"
+ "generated_at": "2026-12-05T11:44:30+00:00",
+ "sha": "67317a4d3ac96120"
 }

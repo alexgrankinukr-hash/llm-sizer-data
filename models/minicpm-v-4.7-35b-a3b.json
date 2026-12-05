@@ -64,7 +64,7 @@
   "moe_layers": 40,
   "accel_mtp": true,
   "accel_dflash_repo": null,
-  "accel_dspark_repo": "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark",
+  "accel_dspark_repo": "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf",
   "conventional_assumed": false,
   "source": "config",
   "config_sha": "adfcc97600cf8777",
@@ -154,7 +154,7 @@
    "repo": "bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q3_K_S",
+   "label": "IQ3_XS",
    "bits": 3.71,
    "size_gb": 16.32,
    "size_bytes": 16317921472,
@@ -167,7 +167,7 @@
    "repo": "bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "Q3_K_S",
    "bits": 3.71,
    "size_gb": 16.32,
    "size_bytes": 16317921472,
@@ -271,7 +271,7 @@
    "repo": "bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "IQ4_NL",
+   "label": "Q4_K_M",
    "bits": 5.07,
    "size_gb": 22.32,
    "size_bytes": 22317742272,
@@ -284,7 +284,7 @@
    "repo": "bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "IQ4_NL",
    "bits": 5.07,
    "size_gb": 22.32,
    "size_bytes": 22317742272,
@@ -744,13 +744,13 @@
  "special_builds": [],
  "drafts": {
   "dflash": null,
-  "dspark": "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark"
+  "dspark": "openbmb/MiniCPM-V-4.7-35B-A3B-DSpark-gguf"
  },
  "timestamps": {
   "first_seen": "2026-10-15T08:11:19.665471+00:00",
-  "last_checked": "2026-12-04T04:06:12.925165+00:00",
+  "last_checked": "2026-12-05T11:44:06.093088+00:00",
   "last_changed": "2026-10-15T08:11:19.665471+00:00"
  },
- "generated_at": "2026-12-04T04:06:50+00:00",
- "sha": "92e981fcd2bd4fd2"
+ "generated_at": "2026-12-05T11:44:30+00:00",
+ "sha": "7cedcbe73645c1ff"
 }
