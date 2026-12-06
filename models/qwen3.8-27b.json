@@ -63,7 +63,7 @@
   "moe_layers": null,
   "accel_mtp": true,
   "accel_dflash_repo": "z-lab/Qwen3.8-27B-DFlash2-GGUF",
-  "accel_dspark_repo": "Doopeworld/Qwen3.8-27B-DSpark-vLLM",
+  "accel_dspark_repo": "RadixArk/Qwen3.8-27B-DSpark",
   "conventional_assumed": false,
   "source": "config",
   "config_sha": "f4086622d4e465bf",
@@ -517,7 +517,7 @@
    "repo": "bartowski/Qwen3.8-27B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen3.8-27B-GGUF",
    "format": "gguf",
-   "label": "IQ4_NL",
+   "label": "Q4_K_M",
    "bits": 5.02,
    "size_gb": 17.44,
    "size_bytes": 17442399968,
@@ -530,7 +530,7 @@
    "repo": "bartowski/Qwen3.8-27B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen3.8-27B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "IQ4_NL",
    "bits": 5.02,
    "size_gb": 17.44,
    "size_bytes": 17442399968,
@@ -930,19 +930,6 @@
    "first_seen": "2026-09-02"
   },
   {
-   "repo": "unsloth/Qwen3.8-27B-FP8",
-   "url": "https://huggingface.co/unsloth/Qwen3.8-27B-FP8",
-   "format": "safetensors",
-   "label": "FP8",
-   "bits": 8.89,
-   "size_gb": 30.87,
-   "size_bytes": 30866866928,
-   "quantizer": "unsloth",
-   "file_count": 66,
-   "qat": false,
-   "first_seen": "2026-09-02"
-  },
-  {
    "repo": "Qwen/Qwen3.8-27B-FP8",
    "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8",
    "format": "safetensors",
@@ -951,6 +938,19 @@
    "size_gb": 30.87,
    "size_bytes": 30866866928,
    "quantizer": "official",
+   "file_count": 66,
+   "qat": false,
+   "first_seen": "2026-09-02"
+  },
+  {
+   "repo": "unsloth/Qwen3.8-27B-FP8",
+   "url": "https://huggingface.co/unsloth/Qwen3.8-27B-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.89,
+   "size_gb": 30.87,
+   "size_bytes": 30866866928,
+   "quantizer": "unsloth",
    "file_count": 66,
    "qat": false,
    "first_seen": "2026-09-02"
@@ -1055,13 +1055,13 @@
  "special_builds": [],
  "drafts": {
   "dflash": "z-lab/Qwen3.8-27B-DFlash2-GGUF",
-  "dspark": "Doopeworld/Qwen3.8-27B-DSpark-vLLM"
+  "dspark": "RadixArk/Qwen3.8-27B-DSpark"
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:18:39.014131+00:00",
-  "last_checked": "2026-12-05T11:43:48.057487+00:00",
+  "last_checked": "2026-12-06T11:41:00.145468+00:00",
   "last_changed": "2026-09-02T20:18:39.014131+00:00"
  },
- "generated_at": "2026-12-05T11:44:30+00:00",
- "sha": "3b06c2d19d4dd044"
+ "generated_at": "2026-12-06T11:41:29+00:00",
+ "sha": "d84ea8600c2adfc0"
 }

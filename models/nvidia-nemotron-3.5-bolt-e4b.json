@@ -496,6 +496,19 @@
    "first_seen": "2026-10-25"
   },
   {
+   "repo": "ggml-org/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+   "url": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
+   "format": "gguf",
+   "label": "Q8_0",
+   "bits": 8.01,
+   "size_gb": 8.0,
+   "size_bytes": 8003720576,
+   "quantizer": "ggml-org",
+   "file_count": 1,
+   "qat": false,
+   "first_seen": "2026-10-25"
+  },
+  {
    "repo": "lmstudio-community/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
    "url": "https://huggingface.co/lmstudio-community/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
    "format": "gguf",
@@ -504,19 +517,6 @@
    "size_gb": 8.03,
    "size_bytes": 8031243872,
    "quantizer": "lmstudio-community",
-   "file_count": 1,
-   "qat": false,
-   "first_seen": "2026-10-25"
-  },
-  {
-   "repo": "ggml-org/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
-   "url": "https://huggingface.co/ggml-org/NVIDIA-Nemotron-3.5-Bolt-E4B-GGUF",
-   "format": "gguf",
-   "label": "Q8_0",
-   "bits": 8.04,
-   "size_gb": 8.03,
-   "size_bytes": 8031245312,
-   "quantizer": "ggml-org",
    "file_count": 1,
    "qat": false,
    "first_seen": "2026-10-25"
@@ -580,7 +580,7 @@
    "label": "BF16",
    "bits": 15.06,
    "size_gb": 15.05,
-   "size_bytes": 15053100032,
+   "size_bytes": 15053100416,
    "quantizer": "ggml-org",
    "file_count": 1,
    "qat": false,
@@ -625,9 +625,9 @@
  },
  "timestamps": {
   "first_seen": "2026-10-25T08:19:13.152545+00:00",
-  "last_checked": "2026-11-12T10:53:01.646447+00:00",
+  "last_checked": "2026-12-06T11:41:27.740673+00:00",
   "last_changed": "2026-10-25T08:19:13.152545+00:00"
  },
- "generated_at": "2026-12-05T11:44:30+00:00",
- "sha": "ab27cfd24509f0cb"
+ "generated_at": "2026-12-06T11:41:29+00:00",
+ "sha": "0e96f5b020874e7f"
 }
