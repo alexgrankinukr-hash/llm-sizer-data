@@ -130,6 +130,19 @@
    "first_seen": "2026-12-05"
   },
   {
+   "repo": "ggml-org/medgemma-2-26B-A4B-it-GGUF",
+   "url": "https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF",
+   "format": "gguf",
+   "label": "Q4_K_M",
+   "bits": 5.08,
+   "size_gb": 16.39,
+   "size_bytes": 16392451136,
+   "quantizer": "ggml-org",
+   "file_count": 1,
+   "qat": false,
+   "first_seen": "2026-12-05"
+  },
+  {
    "repo": "unsloth/medgemma-2-26B-A4B-it-GGUF",
    "url": "https://huggingface.co/unsloth/medgemma-2-26B-A4B-it-GGUF",
    "format": "gguf",
@@ -138,19 +151,6 @@
    "size_gb": 17.01,
    "size_bytes": 17010980672,
    "quantizer": "unsloth",
-   "file_count": 1,
-   "qat": false,
-   "first_seen": "2026-12-05"
-  },
-  {
-   "repo": "ggml-org/medgemma-2-26B-A4B-it-GGUF",
-   "url": "https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF",
-   "format": "gguf",
-   "label": "Q4_K_M",
-   "bits": 5.44,
-   "size_gb": 17.55,
-   "size_bytes": 17545884832,
-   "quantizer": "ggml-org",
    "file_count": 1,
    "qat": false,
    "first_seen": "2026-12-05"
@@ -173,9 +173,9 @@
    "url": "https://huggingface.co/ggml-org/medgemma-2-26B-A4B-it-GGUF",
    "format": "gguf",
    "label": "Q6_K",
-   "bits": 7.13,
-   "size_gb": 22.99,
-   "size_bytes": 22993695904,
+   "bits": 7.18,
+   "size_gb": 23.17,
+   "size_bytes": 23172478016,
    "quantizer": "ggml-org",
    "file_count": 1,
    "qat": false,
@@ -201,7 +201,7 @@
    "label": "Q8_0",
    "bits": 8.33,
    "size_gb": 26.86,
-   "size_bytes": 26859860928,
+   "size_bytes": 26859860832,
    "quantizer": "ggml-org",
    "file_count": 1,
    "qat": false,
@@ -227,7 +227,7 @@
    "label": "BF16",
    "bits": 15.66,
    "size_gb": 50.51,
-   "size_bytes": 50505137088,
+   "size_bytes": 50505136992,
    "quantizer": "ggml-org",
    "file_count": 1,
    "qat": false,
@@ -282,9 +282,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:20.058056+00:00",
-  "last_checked": "2026-12-05T11:44:20.058056+00:00",
+  "last_checked": "2026-12-07T13:02:52.566684+00:00",
   "last_changed": "2026-12-05T11:44:20.058056+00:00"
  },
- "generated_at": "2026-12-06T11:41:29+00:00",
- "sha": "6f0dfc7e77c2cd35"
+ "generated_at": "2026-12-07T13:03:07+00:00",
+ "sha": "f813b10de4cd788d"
 }

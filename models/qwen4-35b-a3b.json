@@ -381,6 +381,19 @@
    "first_seen": "2026-12-05"
   },
   {
+   "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
+   "url": "https://huggingface.co/lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
+   "format": "mlx",
+   "label": "MLX-4bit",
+   "bits": 4.52,
+   "size_gb": 32.14,
+   "size_bytes": 32135506387,
+   "quantizer": "lmstudio-community",
+   "file_count": 7,
+   "qat": false,
+   "first_seen": "2026-12-07"
+  },
+  {
    "repo": "mlx-community/Qwen4-35B-A3B-4bit",
    "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-4bit",
    "format": "mlx",
@@ -491,7 +504,7 @@
    "label": "MLX-4bit",
    "bits": 4.91,
    "size_gb": 34.9,
-   "size_bytes": 34898465456,
+   "size_bytes": 34898625312,
    "quantizer": "unsloth",
    "file_count": 8,
    "qat": false,
@@ -654,6 +667,19 @@
    "first_seen": "2026-12-05"
   },
   {
+   "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-6bit",
+   "url": "https://huggingface.co/lmstudio-community/Qwen4-35B-A3B-MLX-6bit",
+   "format": "mlx",
+   "label": "MLX-6bit",
+   "bits": 6.48,
+   "size_gb": 46.01,
+   "size_bytes": 46009330906,
+   "quantizer": "lmstudio-community",
+   "file_count": 9,
+   "qat": false,
+   "first_seen": "2026-12-07"
+  },
+  {
    "repo": "mlx-community/Qwen4-35B-A3B-6bit",
    "url": "https://huggingface.co/mlx-community/Qwen4-35B-A3B-6bit",
    "format": "mlx",
@@ -756,6 +782,19 @@
    "file_count": 2,
    "qat": false,
    "first_seen": "2026-12-05"
+  },
+  {
+   "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-8bit",
+   "url": "https://huggingface.co/lmstudio-community/Qwen4-35B-A3B-MLX-8bit",
+   "format": "mlx",
+   "label": "MLX-8bit",
+   "bits": 8.43,
+   "size_gb": 59.88,
+   "size_bytes": 59883154540,
+   "quantizer": "lmstudio-community",
+   "file_count": 12,
+   "qat": false,
+   "first_seen": "2026-12-07"
   },
   {
    "repo": "mlx-community/Qwen4-35B-A3B-8bit",
@@ -872,7 +911,7 @@
    "label": "Q8_0"
   },
   "mlx4": {
-   "repo": "unsloth/Qwen4-35B-A3B-MLX-4bit",
+   "repo": "lmstudio-community/Qwen4-35B-A3B-MLX-4bit",
    "label": "MLX-4bit"
   },
   "native": {
@@ -887,9 +926,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-06T11:41:21.518899+00:00",
+  "last_checked": "2026-12-07T13:02:46.539463+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-06T11:41:29+00:00",
- "sha": "bd7c88dce1f0f58b"
+ "generated_at": "2026-12-07T13:03:07+00:00",
+ "sha": "3469e491d34a0e32"
 }

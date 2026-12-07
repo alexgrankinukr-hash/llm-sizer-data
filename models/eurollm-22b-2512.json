@@ -10,8 +10,8 @@
  "params_total": 22637328384,
  "params_active": 22637328384,
  "params_active_source": "dense",
- "context_max": 32768,
- "native_bits": 16.0,
+ "context_max": null,
+ "native_bits": null,
  "license": {
   "name": "apache-2.0",
   "url": null,
@@ -53,10 +53,12 @@
  "featured": false,
  "tier": null,
  "rank": null,
- "gated": "false",
- "status": "active",
+ "gated": "auto",
+ "status": "needs_token",
  "superseded_by": null,
- "notes": [],
+ "notes": [
+  "config.json unavailable (gated or missing); architecture assumed conventional"
+ ],
  "four_bit_native": false,
  "architecture": {
   "model_type": "llama",
@@ -532,9 +534,9 @@
  },
  "timestamps": {
   "first_seen": "2026-11-29T22:00:30.655891+00:00",
-  "last_checked": "2026-12-06T11:41:27.953833+00:00",
-  "last_changed": "2026-11-29T22:00:30.655891+00:00"
+  "last_checked": "2026-12-07T13:03:02.541110+00:00",
+  "last_changed": "2026-12-07T13:03:02.541110+00:00"
  },
- "generated_at": "2026-12-06T11:41:29+00:00",
- "sha": "5d51fc8018392564"
+ "generated_at": "2026-12-07T13:03:07+00:00",
+ "sha": "ac02f7a7971955be"
 }
