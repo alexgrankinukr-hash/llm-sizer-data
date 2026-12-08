@@ -849,6 +849,19 @@
    "first_seen": "2026-12-05"
   },
   {
+   "repo": "unsloth/Qwen4-35B-A3B-FP8",
+   "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.47,
+   "size_gb": 60.17,
+   "size_bytes": 60165780266,
+   "quantizer": "unsloth",
+   "file_count": 33,
+   "qat": false,
+   "first_seen": "2026-12-08"
+  },
+  {
    "repo": "unsloth/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
@@ -926,9 +939,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-07T13:02:46.539463+00:00",
+  "last_checked": "2026-12-08T14:11:07.321216+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-07T13:03:07+00:00",
- "sha": "3469e491d34a0e32"
+ "generated_at": "2026-12-08T14:11:18+00:00",
+ "sha": "ea849386aad6a8b2"
 }

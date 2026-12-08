@@ -29,7 +29,8 @@
   "endpoints_compatible",
   "8-bit",
   "fp8",
-  "deploy:azure"
+  "deploy:azure",
+  "deploy:sagemaker"
  ],
  "featured": true,
  "tier": "frontier",
@@ -252,9 +253,9 @@
  },
  "timestamps": {
   "first_seen": "2026-10-19T08:44:08.718782+00:00",
-  "last_checked": "2026-12-07T13:02:18.978508+00:00",
+  "last_checked": "2026-12-08T14:10:50.421013+00:00",
   "last_changed": "2026-10-19T08:44:08.718782+00:00"
  },
- "generated_at": "2026-12-07T13:03:07+00:00",
- "sha": "ce0a09df3dd02820"
+ "generated_at": "2026-12-08T14:11:18+00:00",
+ "sha": "bc8049c4c1306323"
 }
