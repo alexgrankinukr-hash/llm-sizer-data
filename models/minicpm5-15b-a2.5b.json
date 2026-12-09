@@ -180,7 +180,7 @@
    "repo": "bartowski/MiniCPM5-15B-A2.5B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF",
    "format": "gguf",
-   "label": "IQ3_M",
+   "label": "Q3_K_L",
    "bits": 4.27,
    "size_gb": 8.01,
    "size_bytes": 8005678368,
@@ -193,7 +193,7 @@
    "repo": "bartowski/MiniCPM5-15B-A2.5B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM5-15B-A2.5B-GGUF",
    "format": "gguf",
-   "label": "Q3_K_L",
+   "label": "IQ3_M",
    "bits": 4.27,
    "size_gb": 8.01,
    "size_bytes": 8005678368,
@@ -423,6 +423,6 @@
   "last_checked": "2026-12-05T11:44:27.749661+00:00",
   "last_changed": "2026-12-05T11:44:27.749661+00:00"
  },
- "generated_at": "2026-12-08T14:11:18+00:00",
- "sha": "c8604bcc1742caa6"
+ "generated_at": "2026-12-09T16:21:36+00:00",
+ "sha": "7a2882ba840671e4"
 }

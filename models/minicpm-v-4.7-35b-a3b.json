@@ -596,7 +596,7 @@
    "repo": "openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "format": "gguf",
-   "label": "Q5_0",
+   "label": "Q5_K_S",
    "bits": 10.9,
    "size_gb": 47.96,
    "size_bytes": 47961470784,
@@ -609,7 +609,7 @@
    "repo": "openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "format": "gguf",
-   "label": "Q5_K_S",
+   "label": "Q5_0",
    "bits": 10.9,
    "size_gb": 47.96,
    "size_bytes": 47961470784,
@@ -748,9 +748,9 @@
  },
  "timestamps": {
   "first_seen": "2026-10-15T08:11:19.665471+00:00",
-  "last_checked": "2026-12-08T14:11:02.473575+00:00",
+  "last_checked": "2026-12-09T16:20:55.033180+00:00",
   "last_changed": "2026-10-15T08:11:19.665471+00:00"
  },
- "generated_at": "2026-12-08T14:11:18+00:00",
- "sha": "939980de159e0647"
+ "generated_at": "2026-12-09T16:21:36+00:00",
+ "sha": "66d98e4421c1cd22"
 }
