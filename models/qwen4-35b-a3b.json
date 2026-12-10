@@ -267,7 +267,7 @@
    "repo": "bartowski/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "Q3_K_S",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618150176,
@@ -280,7 +280,7 @@
    "repo": "bartowski/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q3_K_S",
+   "label": "IQ3_XS",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618150176,
@@ -952,9 +952,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-10T13:17:18.463110+00:00",
+  "last_checked": "2026-12-10T17:57:18.239905+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-10T13:18:27+00:00",
- "sha": "da080273a14977af"
+ "generated_at": "2026-12-10T17:57:54+00:00",
+ "sha": "baffed31bb9dc024"
 }
