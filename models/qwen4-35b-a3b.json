@@ -1,7 +1,7 @@
 {
  "schema": "llm-sizer/models v1",
  "id": "qwen4-35b-a3b",
- "name": "Qwen4-35B-A3B",
+ "name": "Qwen 4 35B-A3B",
  "provider": "Qwen",
  "hf_repo": "Qwen/Qwen4-35B-A3B",
  "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
@@ -26,14 +26,14 @@
   "eval-results",
   "endpoints_compatible"
  ],
- "featured": false,
- "tier": null,
- "rank": null,
+ "featured": true,
+ "tier": "laptop",
+ "rank": 1,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
  "notes": [
-  "architecture read from config, but the model family is unfamiliar — treat cache math as approximate"
+  "56.8B parameters in all: the 36.3B model plus a 20.5B-parameter n-gram table (16 lookup tables of 10 million rows, read a few rows per word). 3B parameters are read per generated token. The table is 11.5 GB of the 32.2 GB MLX 4-bit file: oMLX loads it into memory when there is room and keeps it on the SSD when there is not (SSD N-gram Offload, switched on by itself when the model would not fit), so a 32 GB Mac runs the 4-bit file with about 21 GB in memory. With the table in memory it writes about 10 % faster. Hybrid attention: 10 of 40 layers keep a growing cache, and an index picks 2,048 cached tokens for each of them per word on MLX."
  ],
  "four_bit_native": false,
  "architecture": {
@@ -59,9 +59,9 @@
   "moe_intermediate": 512,
   "moe_layers": 40,
   "accel_mtp": true,
-  "accel_dflash_repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "accel_dflash_repo": "incoai/Qwen4-35B-A3B-DFlash2",
   "accel_dspark_repo": null,
-  "conventional_assumed": true,
+  "conventional_assumed": false,
   "source": "config",
   "config_sha": "a986f57cd507ed1c",
   "notes": [],
@@ -267,7 +267,7 @@
    "repo": "bartowski/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q3_K_S",
+   "label": "IQ3_XS",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618150176,
@@ -280,7 +280,7 @@
    "repo": "bartowski/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "Q3_K_S",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618150176,
@@ -436,7 +436,7 @@
    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K",
+   "label": "Q4_K_M",
    "bits": 4.63,
    "size_gb": 32.9,
    "size_bytes": 32897838496,
@@ -449,7 +449,7 @@
    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "Q4_K",
    "bits": 4.63,
    "size_gb": 32.9,
    "size_bytes": 32897838496,
@@ -849,6 +849,19 @@
    "first_seen": "2026-12-05"
   },
   {
+   "repo": "Qwen/Qwen4-35B-A3B-FP8",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.47,
+   "size_gb": 60.17,
+   "size_bytes": 60165780266,
+   "quantizer": "official",
+   "file_count": 33,
+   "qat": false,
+   "first_seen": "2026-12-10"
+  },
+  {
    "repo": "unsloth/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8",
    "format": "safetensors",
@@ -934,14 +947,14 @@
  },
  "special_builds": [],
  "drafts": {
-  "dflash": "RadixArk/Qwen4-35B-A3B-Dflash2",
+  "dflash": "incoai/Qwen4-35B-A3B-DFlash2",
   "dspark": null
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-09T16:21:03.196264+00:00",
+  "last_checked": "2026-12-10T13:17:18.463110+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-09T16:21:36+00:00",
- "sha": "cbf45d487778644f"
+ "generated_at": "2026-12-10T13:18:27+00:00",
+ "sha": "da080273a14977af"
 }

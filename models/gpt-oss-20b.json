@@ -34,7 +34,7 @@
  ],
  "featured": true,
  "tier": "laptop",
- "rank": 7,
+ "rank": 8,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
@@ -145,7 +145,7 @@
    "repo": "bartowski/openai_gpt-oss-20b-GGUF",
    "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF",
    "format": "gguf",
-   "label": "IQ2_XXS",
+   "label": "IQ2_XS",
    "bits": 4.4,
    "size_gb": 11.51,
    "size_bytes": 11510341696,
@@ -158,7 +158,7 @@
    "repo": "bartowski/openai_gpt-oss-20b-GGUF",
    "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF",
    "format": "gguf",
-   "label": "IQ2_XS",
+   "label": "IQ2_XXS",
    "bits": 4.4,
    "size_gb": 11.51,
    "size_bytes": 11510341696,
@@ -223,7 +223,7 @@
    "repo": "bartowski/openai_gpt-oss-20b-GGUF",
    "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "IQ3_M",
    "bits": 4.42,
    "size_gb": 11.56,
    "size_bytes": 11559002176,
@@ -262,7 +262,7 @@
    "repo": "bartowski/openai_gpt-oss-20b-GGUF",
    "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF",
    "format": "gguf",
-   "label": "IQ3_M",
+   "label": "IQ3_XS",
    "bits": 4.42,
    "size_gb": 11.56,
    "size_bytes": 11559002176,
@@ -736,9 +736,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:29:30.926829+00:00",
-  "last_checked": "2026-12-09T16:20:53.765301+00:00",
+  "last_checked": "2026-12-10T13:17:56.618207+00:00",
   "last_changed": "2026-09-02T20:29:30.926829+00:00"
  },
- "generated_at": "2026-12-09T16:21:36+00:00",
- "sha": "d2ba76c3a7a9c14f"
+ "generated_at": "2026-12-10T13:18:27+00:00",
+ "sha": "a0729a465adc8771"
 }

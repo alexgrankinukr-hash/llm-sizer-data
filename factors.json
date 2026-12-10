@@ -679,27 +679,41 @@
     "groups": [
      "small_active_moe_m4plus",
      "small_active_moe_pre_m4"
-    ]
+    ],
+    "by_architecture": {
+     "qwen4_moe": {
+      "value": 0.42,
+      "n": 2,
+      "source": "fitted",
+      "range": [
+       0.38,
+       0.46
+      ],
+      "chips": [
+       "M5 Max"
+      ]
+     }
+    }
    }
   },
   "validation": {
-   "holdout_rule": "family == gemma-4, or contributor == omlx with no row past 8K, by submission_id; the two oMLX M5 Max submissions that run past 8K (Qwen 3.8 27B to 64K, Nemotron 3 Super at 32K) train the M5-generation MLX context cost, the only long-context M5 rows there are; since 0.16 the oMLX community rows (contributor omlx-community, 2026-10) train on the chips of the 128 GB comparison (M5 Max, M4 Max, M2 Ultra) and hold out on the others (M5 Pro, M3 Ultra, the 64-core M1 Ultra, M5 Ultra), whole submissions; the 48-core M1 Ultra and the one plain M5 Ultra Flash Next session are report rows; since 0.17 the oMLX community rows scraped on 2026-10-19 (one row per model, chip and GPU bin, the median of the plain sessions within 10 % of that group's median, every run id in the note; a group validation.json already covers at 4K is not added) train on gpt-oss-20b, gpt-oss-120b and Qwen3-Coder-Next and hold out whole families, Qwen3.6-35B-A3B and Gemma 4, and every M5 Ultra row",
-   "n_train": 137,
-   "n_holdout": 64,
-   "train_median_err": 0.067,
+   "holdout_rule": "family == gemma-4, or contributor == omlx with no row past 8K, by submission_id; the two oMLX M5 Max submissions that run past 8K (Qwen 3.8 27B to 64K, Nemotron 3 Super at 32K) train the M5-generation MLX context cost, the only long-context M5 rows there are; since 0.16 the oMLX community rows (contributor omlx-community, 2026-10) train on the chips of the 128 GB comparison (M5 Max, M4 Max, M2 Ultra) and hold out on the others (M5 Pro, M3 Ultra, the 64-core M1 Ultra, M5 Ultra), whole submissions; the 48-core M1 Ultra and the one plain M5 Ultra Flash Next session are report rows; since 0.17 the oMLX community rows scraped on 2026-10-19 (one row per model, chip and GPU bin, the median of the plain sessions within 10 % of that group's median, every run id in the note; a group validation.json already covers at 4K is not added) train on gpt-oss-20b, gpt-oss-120b and Qwen3-Coder-Next and hold out whole families, Qwen3.6-35B-A3B and Gemma 4, and every M5 Ultra row; since 0.20 the Qwen 4 35B-A3B rows from the oMLX community board (2026-12-04 and 05) follow the same chip rule: the M5 Max train its own expert-layer ratio, the M5 Pro, M4 and M1 Pro rows hold out, and Sebastian Raschka's DGX Spark llama.cpp rows hold out (they would move the hybrid-mixture GGUF cost every other hybrid shares)",
+   "n_train": 139,
+   "n_holdout": 71,
+   "train_median_err": 0.066,
    "train_p90_err": 0.256,
-   "holdout_median_err": 0.118,
+   "holdout_median_err": 0.127,
    "holdout_p90_err": 0.346,
-   "multiplier_holdout_median_err": 0.95,
-   "multiplier_train_median_err": 0.683,
+   "multiplier_holdout_median_err": 0.946,
+   "multiplier_train_median_err": 0.695,
    "gate": {
     "holdout_median_max": 0.223,
     "no_worse_than_multiplier_by": 0.262,
-    "holdout_median": 0.118,
+    "holdout_median": 0.127,
     "rows_worse": [],
     "passed": true
    },
-   "fitted_at": "2026-10-19"
+   "fitted_at": "2026-12-10"
   },
   "bin_checks": [
    {

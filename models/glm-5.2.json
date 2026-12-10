@@ -62,7 +62,7 @@
   "moe_intermediate": 2048,
   "moe_layers": 75,
   "accel_mtp": true,
-  "accel_dflash_repo": "m8than/GLM-5.2-DFlash2-B12-Writer",
+  "accel_dflash_repo": "m8than/GLM-5.2-DFlash2-B12",
   "accel_dspark_repo": "Anbeeld/GLM-5.2-DSpark-GGUF",
   "conventional_assumed": false,
   "source": "config",
@@ -345,19 +345,6 @@
    "first_seen": "2026-09-02"
   },
   {
-   "repo": "zai-org/GLM-5.2-FP8",
-   "url": "https://huggingface.co/zai-org/GLM-5.2-FP8",
-   "format": "safetensors",
-   "label": "FP8",
-   "bits": 8.02,
-   "size_gb": 755.63,
-   "size_bytes": 755632050320,
-   "quantizer": "official",
-   "file_count": 141,
-   "qat": false,
-   "first_seen": "2026-09-02"
-  },
-  {
    "repo": "unsloth/GLM-5.2-FP8",
    "url": "https://huggingface.co/unsloth/GLM-5.2-FP8",
    "format": "safetensors",
@@ -366,6 +353,19 @@
    "size_gb": 755.63,
    "size_bytes": 755632050320,
    "quantizer": "unsloth",
+   "file_count": 141,
+   "qat": false,
+   "first_seen": "2026-09-02"
+  },
+  {
+   "repo": "zai-org/GLM-5.2-FP8",
+   "url": "https://huggingface.co/zai-org/GLM-5.2-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.02,
+   "size_gb": 755.63,
+   "size_bytes": 755632050320,
+   "quantizer": "official",
    "file_count": 141,
    "qat": false,
    "first_seen": "2026-09-02"
@@ -456,14 +456,14 @@
  },
  "special_builds": [],
  "drafts": {
-  "dflash": "m8than/GLM-5.2-DFlash2-B12-Writer",
+  "dflash": "m8than/GLM-5.2-DFlash2-B12",
   "dspark": "Anbeeld/GLM-5.2-DSpark-GGUF"
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:29:51.274032+00:00",
-  "last_checked": "2026-12-09T16:21:34.115737+00:00",
+  "last_checked": "2026-12-10T13:18:25.914651+00:00",
   "last_changed": "2026-09-02T20:29:51.274032+00:00"
  },
- "generated_at": "2026-12-09T16:21:36+00:00",
- "sha": "e21e16bbf5eaba8b"
+ "generated_at": "2026-12-10T13:18:27+00:00",
+ "sha": "bb256428fe7f5654"
 }
