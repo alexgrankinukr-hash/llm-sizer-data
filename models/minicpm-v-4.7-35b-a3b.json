@@ -271,7 +271,7 @@
    "repo": "bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "IQ4_NL",
    "bits": 5.07,
    "size_gb": 22.32,
    "size_bytes": 22317742272,
@@ -284,7 +284,7 @@
    "repo": "bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/MiniCPM-V-4.7-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "IQ4_NL",
+   "label": "Q4_K_M",
    "bits": 5.07,
    "size_gb": 22.32,
    "size_bytes": 22317742272,
@@ -596,7 +596,7 @@
    "repo": "openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "format": "gguf",
-   "label": "Q5_0",
+   "label": "Q5_K_S",
    "bits": 10.9,
    "size_gb": 47.96,
    "size_bytes": 47961470784,
@@ -609,7 +609,7 @@
    "repo": "openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "url": "https://huggingface.co/openbmb/MiniCPM-V-4.7-35B-A3B-gguf",
    "format": "gguf",
-   "label": "Q5_K_S",
+   "label": "Q5_0",
    "bits": 10.9,
    "size_gb": 47.96,
    "size_bytes": 47961470784,
@@ -748,9 +748,9 @@
  },
  "timestamps": {
   "first_seen": "2026-10-15T08:11:19.665471+00:00",
-  "last_checked": "2026-12-10T17:57:35.295037+00:00",
+  "last_checked": "2026-12-11T19:17:47.818841+00:00",
   "last_changed": "2026-10-15T08:11:19.665471+00:00"
  },
- "generated_at": "2026-12-10T17:57:54+00:00",
- "sha": "e79b602c8a1671e0"
+ "generated_at": "2026-12-11T19:18:07+00:00",
+ "sha": "b2993bb206e5b6a2"
 }
