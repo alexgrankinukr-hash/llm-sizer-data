@@ -1,7 +1,7 @@
 {
  "schema": "llm-sizer/models v1",
- "generated_at": "2026-12-12T17:58:33+00:00",
- "count": 181,
+ "generated_at": "2026-12-13T17:22:39+00:00",
+ "count": 183,
  "featured_count": 31,
  "models": [
   {
@@ -44,7 +44,7 @@
    "quant_count": 66,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "e8b70e80bbb679bc"
+   "detail_sha": "d980bec7c113b9f7"
   },
   {
    "id": "qwen3.8-27b",
@@ -86,7 +86,7 @@
    "quant_count": 74,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "b133a2dab2f4924d"
+   "detail_sha": "b887208b1d3e653a"
   },
   {
    "id": "inkling-2-mini",
@@ -128,7 +128,7 @@
    "quant_count": 69,
    "four_bit_native": true,
    "has_special_build": false,
-   "detail_sha": "f586c6f66290028a"
+   "detail_sha": "b3618195aaf8a9f1"
   },
   {
    "id": "qwen3.6-35b-a3b",
@@ -170,7 +170,7 @@
    "quant_count": 72,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "5e5095fbd2c7de6d"
+   "detail_sha": "47058383370c0009"
   },
   {
    "id": "gemma-4-12b",
@@ -212,7 +212,7 @@
    "quant_count": 70,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "50ab733e0d094764"
+   "detail_sha": "bc3b035f4570d162"
   },
   {
    "id": "gemma-4-26b-a4b",
@@ -254,7 +254,7 @@
    "quant_count": 73,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "4e60bb8e5844c1d5"
+   "detail_sha": "45c01323ed4da94d"
   },
   {
    "id": "gemma-4-e4b",
@@ -296,7 +296,7 @@
    "quant_count": 69,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "9aa0176d16e9233f"
+   "detail_sha": "8eeb886b6ac06c48"
   },
   {
    "id": "gpt-oss-20b",
@@ -338,7 +338,7 @@
    "quant_count": 49,
    "four_bit_native": true,
    "has_special_build": false,
-   "detail_sha": "f29b0bfe97e723a6"
+   "detail_sha": "0cdfe2cd1fadb3cc"
   },
   {
    "id": "muse-glimmer-30b",
@@ -380,7 +380,7 @@
    "quant_count": 57,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "e470f7309969629b"
+   "detail_sha": "39877fa66ec68fd0"
   },
   {
    "id": "minicpm-v-4.7-35b-a3b",
@@ -422,7 +422,7 @@
    "quant_count": 50,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "73bf2fb8c7fff0a4"
+   "detail_sha": "b7eeeb6d2a42b2ff"
   },
   {
    "id": "flint",
@@ -463,7 +463,7 @@
    "quant_count": 42,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "466fa9ff377061cb"
+   "detail_sha": "c835d1dd716d6408"
   },
   {
    "id": "gemma-4-31b",
@@ -505,7 +505,7 @@
    "quant_count": 75,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "cb050936896fc71d"
+   "detail_sha": "f85f822d65438e99"
   },
   {
    "id": "qwen3-coder-next",
@@ -547,7 +547,7 @@
    "quant_count": 88,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "7c10267260ba9497"
+   "detail_sha": "aeab3a2f05c9f5fb"
   },
   {
    "id": "gpt-oss-120b",
@@ -589,7 +589,7 @@
    "quant_count": 40,
    "four_bit_native": true,
    "has_special_build": false,
-   "detail_sha": "69ebae04a8fd1270"
+   "detail_sha": "43379b27dea3979b"
   },
   {
    "id": "mistral-small-4-119b-2603",
@@ -631,7 +631,7 @@
    "quant_count": 60,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "77bcfe2a95fe51f9"
+   "detail_sha": "53904fc545b3a8b8"
   },
   {
    "id": "nvidia-nemotron-3.5-super-vl-120b-a12b",
@@ -672,7 +672,7 @@
    "quant_count": 17,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "83bcd8e035657df9"
+   "detail_sha": "f35c78171edb3442"
   },
   {
    "id": "qwen3.5-122b-a10b",
@@ -714,7 +714,7 @@
    "quant_count": 64,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "7b1e6d418a612e12"
+   "detail_sha": "a8d4513c35859148"
   },
   {
    "id": "mistral-medium-3.5-128b",
@@ -756,7 +756,7 @@
    "quant_count": 54,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "682f3aca1f45cb37"
+   "detail_sha": "d08f294af403cd4b"
   },
   {
    "id": "qwen3.8-flash-next",
@@ -798,7 +798,7 @@
    "quant_count": 51,
    "four_bit_native": false,
    "has_special_build": true,
-   "detail_sha": "9f2408a2fb8c10b2"
+   "detail_sha": "7eeea28f5636af6d"
   },
   {
    "id": "deepseek-v4-flash-0731",
@@ -839,7 +839,7 @@
    "quant_count": 19,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "15e10eb03020516f"
+   "detail_sha": "74315530fa6a067c"
   },
   {
    "id": "glm-5.3-flash",
@@ -881,7 +881,7 @@
    "quant_count": 19,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "c1bb7294d05e296d"
+   "detail_sha": "db00cb08292bb03a"
   },
   {
    "id": "qwen3.5-397b-a17b",
@@ -923,7 +923,7 @@
    "quant_count": 71,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "a228c3561518003e"
+   "detail_sha": "38c6482aaa09043e"
   },
   {
    "id": "minimax-m3.1-flash",
@@ -965,7 +965,7 @@
    "quant_count": 11,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "7713f17f97ade2f4"
+   "detail_sha": "27480553643a263d"
   },
   {
    "id": "nvidia-nemotron-3-ultra-550b-a55b",
@@ -1006,7 +1006,7 @@
    "quant_count": 25,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "04640cfa074e0f86"
+   "detail_sha": "2f4e8c6ba80923ee"
   },
   {
    "id": "inkling-2-small",
@@ -1048,7 +1048,7 @@
    "quant_count": 36,
    "four_bit_native": true,
    "has_special_build": false,
-   "detail_sha": "3bf8d56c3773929f"
+   "detail_sha": "d99a17778d9564d7"
   },
   {
    "id": "glm-5.3",
@@ -1090,7 +1090,7 @@
    "quant_count": 15,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "97704bd1a0af2326"
+   "detail_sha": "48a7aecdee6c9950"
   },
   {
    "id": "deepseek-v4.1-flash-1017",
@@ -1131,7 +1131,7 @@
    "quant_count": 12,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "a34cd726e36da349"
+   "detail_sha": "79a986d779264e8d"
   },
   {
    "id": "mistral-large-4-1t-a52b",
@@ -1173,7 +1173,7 @@
    "quant_count": 23,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "03a1cecba58959d8"
+   "detail_sha": "b5a4889c0cd8c5be"
   },
   {
    "id": "deepseek-v4-pro-0813",
@@ -1214,7 +1214,7 @@
    "quant_count": 3,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "1f948f98d452136f"
+   "detail_sha": "50a1938c80bcb04c"
   },
   {
    "id": "kimi-k3",
@@ -1255,7 +1255,7 @@
    "quant_count": 8,
    "four_bit_native": true,
    "has_special_build": false,
-   "detail_sha": "055c4e61adf52b9b"
+   "detail_sha": "a7e8f8bbf19efe6d"
   },
   {
    "id": "kimi-k3.1-pro",
@@ -1295,7 +1295,7 @@
    "quant_count": 1,
    "four_bit_native": true,
    "has_special_build": false,
-   "detail_sha": "a44421b60443ecad"
+   "detail_sha": "7f6e2af9998ad255"
   },
   {
    "id": "apex-35b-v1.0",
@@ -1377,7 +1377,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "ee0b9dac8c047cc0"
+   "detail_sha": "4621b89fe603e909"
   },
   {
    "id": "arex-2",
@@ -1790,7 +1790,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "0ebb93d549f57a97"
+   "detail_sha": "93fa6cc871e324d0"
   },
   {
    "id": "computer-10",
@@ -1955,7 +1955,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "eba45ac17730ec03"
+   "detail_sha": "00707cbd95344288"
   },
   {
    "id": "deepseek-v4.1-flash",
@@ -2037,7 +2037,7 @@
    "quant_count": 30,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "3bdd2cff43f2ad6e"
+   "detail_sha": "2da10991d3229068"
   },
   {
    "id": "deepseek-v4-flash-vision-exp",
@@ -2119,7 +2119,7 @@
    "quant_count": 4,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "50e4b89d9f44614d"
+   "detail_sha": "20ceff47c9be9152"
   },
   {
    "id": "deepseek-v4-pro-qwen3.5-9b",
@@ -2202,7 +2202,7 @@
    "quant_count": 65,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "7640d81816cbe982"
+   "detail_sha": "bc42701bfa176dd5"
   },
   {
    "id": "dr-tulu2-4b",
@@ -2326,7 +2326,7 @@
    "quant_count": 32,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "9c564e72fe8db26e"
+   "detail_sha": "c816d42a0237a175"
   },
   {
    "id": "flint-v1.1",
@@ -2575,7 +2575,7 @@
    "quant_count": 28,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "9c2014b01deea8d5"
+   "detail_sha": "c2906a714bc55ceb"
   },
   {
    "id": "halos-safety-reasoner",
@@ -3112,6 +3112,47 @@
    "detail_sha": "11d224527798441e"
   },
   {
+   "id": "inkling-2-mini-base",
+   "name": "Inkling-2-Mini-Base",
+   "provider": "thinkingmachines",
+   "hf_repo": "thinkingmachines/Inkling-2-Mini-Base",
+   "released": "2026-12-09",
+   "params_total_b": 26.39,
+   "params_active_b": 3.63,
+   "context_max": null,
+   "featured": false,
+   "tier": null,
+   "rank": null,
+   "gated": "false",
+   "status": "active",
+   "license": "apache-2.0",
+   "commercial": true,
+   "arch": "gqa",
+   "hybrid": true,
+   "moe": true,
+   "assumed": false,
+   "accel": {
+    "mtp": false,
+    "dflash": false,
+    "dspark": false
+   },
+   "kv_bytes_per_token_8bit": 16384,
+   "sizes": {
+    "min_gb": 10.57,
+    "q4_gb": 18.31,
+    "q8_gb": 27.82,
+    "native_gb": 19.53
+   },
+   "formats": [
+    "gguf",
+    "safetensors"
+   ],
+   "quant_count": 25,
+   "four_bit_native": false,
+   "has_special_build": false,
+   "detail_sha": "d23b31724d1e2e05"
+  },
+  {
    "id": "inkling-2-mini-unbound",
    "name": "Inkling-2-Mini-Unbound",
    "provider": "nokeepai",
@@ -3274,7 +3315,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "cfb77b6f68dadee7"
+   "detail_sha": "ebb94117c3035d6a"
   },
   {
    "id": "k2-horizon-375b-a23b",
@@ -3482,7 +3523,7 @@
    "quant_count": 21,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "657f473740fef833"
+   "detail_sha": "88790e2ece8f0969"
   },
   {
    "id": "kolibri-1",
@@ -3687,7 +3728,7 @@
    "quant_count": 23,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "3f977f3509448f37"
+   "detail_sha": "8866f975b08f94ec"
   },
   {
    "id": "lensvlm-9b",
@@ -3769,7 +3810,7 @@
    "quant_count": 62,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "d009c0cb9f1c64b6"
+   "detail_sha": "d1bf614bc4d645ca"
   },
   {
    "id": "lfm3-1.7b",
@@ -3810,7 +3851,7 @@
    "quant_count": 29,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "667c673142342afb"
+   "detail_sha": "77a0c6a543540ba1"
   },
   {
    "id": "lfm3-omni-2b",
@@ -3892,7 +3933,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "b9792a209ecec944"
+   "detail_sha": "e4906085b203f460"
   },
   {
    "id": "lightonocr-3-1b",
@@ -4262,7 +4303,7 @@
    "quant_count": 31,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "2a633bbadf862b1b"
+   "detail_sha": "7fe5d4e33fecf962"
   },
   {
    "id": "lumine2",
@@ -4426,7 +4467,7 @@
    "quant_count": 23,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "c268b8467bb5716b"
+   "detail_sha": "3536035b2f10ea26"
   },
   {
    "id": "mage-vl-cowork",
@@ -4837,7 +4878,7 @@
    "quant_count": 24,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "7a2882ba840671e4"
+   "detail_sha": "662d00e457c6cb84"
   },
   {
    "id": "minicpm5-1b",
@@ -5003,7 +5044,7 @@
    "quant_count": 50,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "e1125ce85033dde6"
+   "detail_sha": "1636f7f573888b6c"
   },
   {
    "id": "mlexpert",
@@ -5044,7 +5085,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "158d0491067a8af3"
+   "detail_sha": "70fbb7f1697f325e"
   },
   {
    "id": "molmo2-8b",
@@ -5167,7 +5208,7 @@
    "quant_count": 23,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "86be6b294d3a0dc1"
+   "detail_sha": "f1712bba342374a6"
   },
   {
    "id": "muse-spark-open-816b-a42b",
@@ -5414,7 +5455,7 @@
    "quant_count": 25,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "31730232a052658d"
+   "detail_sha": "99cf2c70d9992544"
   },
   {
    "id": "nvidia-nemotron-3.5-bolt-74b-a9b",
@@ -5455,7 +5496,7 @@
    "quant_count": 15,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "a605f7505d4fdc89"
+   "detail_sha": "96b062db759e35f7"
   },
   {
    "id": "nvidia-nemotron-3.5-bolt-e4b",
@@ -5621,7 +5662,7 @@
    "quant_count": 62,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "f4dbba4f37cfa98e"
+   "detail_sha": "a8faaa60f642c739"
   },
   {
    "id": "nvidia-nemotron-labs-dory1.0-4b",
@@ -5703,7 +5744,7 @@
    "quant_count": 54,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "45a3ac435e6de8d7"
+   "detail_sha": "84824390922908c0"
   },
   {
    "id": "oc-e-non-v1",
@@ -5990,7 +6031,7 @@
    "quant_count": 37,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "28729fa77eac202f"
+   "detail_sha": "9113c8677751d315"
   },
   {
    "id": "pictor-27b",
@@ -6319,7 +6360,7 @@
    "quant_count": 29,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "34c2e67a285d0d2f"
+   "detail_sha": "dc9375700f991960"
   },
   {
    "id": "rein-npc-4b",
@@ -6401,7 +6442,7 @@
    "quant_count": 23,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "5329287d1817f61d"
+   "detail_sha": "4b1f865eecbec2fa"
   },
   {
    "id": "rubio-27b",
@@ -6442,7 +6483,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "e0add814e955993c"
+   "detail_sha": "d0d7320b68f73045"
   },
   {
    "id": "rubio-4b",
@@ -6729,7 +6770,7 @@
    "quant_count": 23,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "d5a44ffc33110f85"
+   "detail_sha": "d4a49283b12b3b19"
   },
   {
    "id": "soma-1x-lite",
@@ -6894,6 +6935,47 @@
    "four_bit_native": false,
    "has_special_build": false,
    "detail_sha": "5e26b3fdf449a018"
+  },
+  {
+   "id": "swift-qwen4-35b-a3b",
+   "name": "Swift-Qwen4-35B-A3B",
+   "provider": "ukisai",
+   "hf_repo": "ukisai/Swift-Qwen4-35B-A3B",
+   "released": "2026-12-07",
+   "params_total_b": 56.82,
+   "params_active_b": 3.0,
+   "context_max": 1048576,
+   "featured": false,
+   "tier": null,
+   "rank": null,
+   "gated": "false",
+   "status": "active",
+   "license": "apache-2.0",
+   "commercial": true,
+   "arch": "gqa",
+   "hybrid": true,
+   "moe": true,
+   "assumed": false,
+   "accel": {
+    "mtp": true,
+    "dflash": true,
+    "dspark": false
+   },
+   "kv_bytes_per_token_8bit": 10240,
+   "sizes": {
+    "min_gb": 21.8,
+    "q4_gb": 36.13,
+    "q8_gb": 60.0,
+    "native_gb": 113.65
+   },
+   "formats": [
+    "gguf",
+    "safetensors"
+   ],
+   "quant_count": 24,
+   "four_bit_native": false,
+   "has_special_build": false,
+   "detail_sha": "4418260af2e14750"
   },
   {
    "id": "tacit-1.7b",
@@ -7262,7 +7344,7 @@
    "quant_count": 26,
    "four_bit_native": false,
    "has_special_build": false,
-   "detail_sha": "0278248ebefbc78b"
+   "detail_sha": "da2085d606ba2190"
   },
   {
    "id": "voltron-1.1-mini",
@@ -7470,5 +7552,5 @@
    "detail_sha": "abb6a9128fad5895"
   }
  ],
- "sha": "424746553f442b6a"
+ "sha": "7fed547c4c5a59a3"
 }
