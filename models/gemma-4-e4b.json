@@ -63,7 +63,7 @@
   "moe_layers": null,
   "accel_mtp": false,
   "accel_dflash_repo": null,
-  "accel_dspark_repo": "rasyosef/gemma-4-E4B-it-dspark-GGUF",
+  "accel_dspark_repo": "oneiron-dev/gemma-4-E4B-it-DSpark-GGUF",
   "conventional_assumed": false,
   "source": "config",
   "config_sha": "f2530646aa8c6c45",
@@ -945,19 +945,6 @@
    "first_seen": "2026-09-02"
   },
   {
-   "repo": "google/gemma-4-E4B-it",
-   "url": "https://huggingface.co/google/gemma-4-E4B-it",
-   "format": "safetensors",
-   "label": "BF16",
-   "bits": 16.0,
-   "size_gb": 15.99,
-   "size_bytes": 15992595884,
-   "quantizer": "official",
-   "file_count": 1,
-   "qat": false,
-   "first_seen": "2026-09-02"
-  },
-  {
    "repo": "google/gemma-4-E4B",
    "url": "https://huggingface.co/google/gemma-4-E4B",
    "format": "safetensors",
@@ -969,6 +956,19 @@
    "file_count": 1,
    "qat": false,
    "first_seen": "2026-10-20"
+  },
+  {
+   "repo": "google/gemma-4-E4B-it",
+   "url": "https://huggingface.co/google/gemma-4-E4B-it",
+   "format": "safetensors",
+   "label": "BF16",
+   "bits": 16.0,
+   "size_gb": 15.99,
+   "size_bytes": 15992595884,
+   "quantizer": "official",
+   "file_count": 1,
+   "qat": false,
+   "first_seen": "2026-09-02"
   }
  ],
  "reference": {
@@ -992,13 +992,13 @@
  "special_builds": [],
  "drafts": {
   "dflash": null,
-  "dspark": "rasyosef/gemma-4-E4B-it-dspark-GGUF"
+  "dspark": "oneiron-dev/gemma-4-E4B-it-DSpark-GGUF"
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:27:10.073710+00:00",
-  "last_checked": "2026-12-13T17:22:08.521464+00:00",
+  "last_checked": "2026-12-14T18:56:49.778850+00:00",
   "last_changed": "2026-09-02T20:27:10.073710+00:00"
  },
- "generated_at": "2026-12-13T17:22:39+00:00",
- "sha": "8eeb886b6ac06c48"
+ "generated_at": "2026-12-14T18:57:12+00:00",
+ "sha": "cc2444da08061fa1"
 }
