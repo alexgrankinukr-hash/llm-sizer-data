@@ -60,7 +60,7 @@
   "moe_layers": 40,
   "accel_mtp": true,
   "accel_dflash_repo": "incoai/Qwen4-35B-A3B-DFlash2",
-  "accel_dspark_repo": null,
+  "accel_dspark_repo": "agostino-code/Qwen4-35B-A3B-DSpark24-v20-Infernix",
   "conventional_assumed": false,
   "source": "config",
   "config_sha": "a986f57cd507ed1c",
@@ -267,7 +267,7 @@
    "repo": "bartowski/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "Q3_K_S",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618150176,
@@ -280,7 +280,7 @@
    "repo": "bartowski/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q3_K_S",
+   "label": "IQ3_XS",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618150176,
@@ -436,7 +436,7 @@
    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "Q4_K",
    "bits": 4.63,
    "size_gb": 32.9,
    "size_bytes": 32897838496,
@@ -449,7 +449,7 @@
    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K",
+   "label": "Q4_K_M",
    "bits": 4.63,
    "size_gb": 32.9,
    "size_bytes": 32897838496,
@@ -948,13 +948,13 @@
  "special_builds": [],
  "drafts": {
   "dflash": "incoai/Qwen4-35B-A3B-DFlash2",
-  "dspark": null
+  "dspark": "agostino-code/Qwen4-35B-A3B-DSpark24-v20-Infernix"
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-14T18:56:43.483952+00:00",
+  "last_checked": "2026-12-15T22:53:46.932606+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-14T18:57:12+00:00",
- "sha": "342772db8db75277"
+ "generated_at": "2026-12-15T22:54:18+00:00",
+ "sha": "8482574c21349234"
 }
