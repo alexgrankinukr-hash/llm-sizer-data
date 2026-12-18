@@ -24,7 +24,8 @@
   "qwen4_moe",
   "image-text-to-text",
   "eval-results",
-  "endpoints_compatible"
+  "endpoints_compatible",
+  "deploy:azure"
  ],
  "featured": true,
  "tier": "laptop",
@@ -952,9 +953,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-17T09:33:57.954634+00:00",
+  "last_checked": "2026-12-18T09:23:02.753759+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-17T09:34:37+00:00",
- "sha": "2daa02eba9522f34"
+ "generated_at": "2026-12-18T09:23:48+00:00",
+ "sha": "b80a27ec90db45b6"
 }
