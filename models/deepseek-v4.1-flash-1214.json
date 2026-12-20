@@ -28,7 +28,8 @@
   "eval-results",
   "endpoints_compatible",
   "8-bit",
-  "fp8"
+  "fp8",
+  "deploy:azure"
  ],
  "featured": false,
  "tier": null,
@@ -277,9 +278,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-15T22:54:11.559086+00:00",
-  "last_checked": "2026-12-15T22:54:11.559086+00:00",
+  "last_checked": "2026-12-20T09:13:49.227410+00:00",
   "last_changed": "2026-12-15T22:54:11.559086+00:00"
  },
- "generated_at": "2026-12-19T09:02:30+00:00",
- "sha": "2ce3f92ff5ede182"
+ "generated_at": "2026-12-20T09:14:09+00:00",
+ "sha": "71d02c6ae036d145"
 }
