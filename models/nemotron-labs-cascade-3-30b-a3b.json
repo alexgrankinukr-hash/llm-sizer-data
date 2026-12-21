@@ -1,0 +1,133 @@
+{
+ "schema": "llm-sizer/models v1",
+ "id": "nemotron-labs-cascade-3-30b-a3b",
+ "name": "Nemotron-Labs-Cascade-3-30B-A3B",
+ "provider": "nvidia",
+ "hf_repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+ "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+ "variant": "instruct",
+ "released": "2026-12-18",
+ "params_total": 31577937344,
+ "params_active": 3000000000,
+ "params_active_source": "name",
+ "context_max": 1048576,
+ "native_bits": 16.0,
+ "license": {
+  "name": "other",
+  "url": null,
+  "commercial": null,
+  "note": null
+ },
+ "tags": [
+  "transformers",
+  "safetensors",
+  "nemotron_h",
+  "text-generation",
+  "nvidia",
+  "nemotron-labs-cascade-3",
+  "mixture-of-experts",
+  "reasoning",
+  "agentic-coding",
+  "tool-use",
+  "conversational",
+  "custom_code",
+  "endpoints_compatible"
+ ],
+ "featured": false,
+ "tier": null,
+ "rank": null,
+ "gated": "false",
+ "status": "active",
+ "superseded_by": null,
+ "notes": [],
+ "four_bit_native": false,
+ "architecture": {
+  "model_type": "nemotron_h",
+  "attention": "gqa",
+  "layers": 52,
+  "kv_layers": 6,
+  "sliding_layers": 0,
+  "linear_layers": 23,
+  "kv_heads": 2,
+  "head_dim": 128,
+  "k_eq_v": false,
+  "kv_lora_rank": null,
+  "rope_dim": null,
+  "window_size": null,
+  "full_bytes_per_token_8bit": 3072,
+  "sliding_bytes_per_token_8bit": 0,
+  "linear_state_bytes": 20772864,
+  "hidden_size": 2688,
+  "experts_total": 128,
+  "experts_active": 6,
+  "experts_shared": 1,
+  "moe_intermediate": 1856,
+  "moe_layers": 52,
+  "accel_mtp": false,
+  "accel_dflash_repo": "leventct/Nemotron-Labs-Cascade-3-30B-A3B-DFlash2",
+  "accel_dspark_repo": null,
+  "conventional_assumed": false,
+  "source": "config",
+  "config_sha": "3c2121db2a8bad81",
+  "notes": [
+   "block list: only attention blocks counted for the cache",
+   "linear-layer state size estimated"
+  ],
+  "kv_cache_gb_at_128k_8bit": 0.42
+ },
+ "quants": [
+  {
+   "repo": "mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
+   "url": "https://huggingface.co/mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
+   "format": "mlx",
+   "label": "MLX-4bit",
+   "bits": 4.5,
+   "size_gb": 17.78,
+   "size_bytes": 17775425688,
+   "quantizer": "mlx-community",
+   "file_count": 4,
+   "qat": false,
+   "first_seen": "2026-12-21"
+  },
+  {
+   "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "url": "https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "format": "safetensors",
+   "label": "BF16",
+   "bits": 16.0,
+   "size_gb": 63.16,
+   "size_bytes": 63156689416,
+   "quantizer": "official",
+   "file_count": 13,
+   "qat": false,
+   "first_seen": "2026-12-21"
+  }
+ ],
+ "reference": {
+  "q4": {
+   "repo": "mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
+   "label": "MLX-4bit"
+  },
+  "q8": null,
+  "mlx4": {
+   "repo": "mlx-community/Nemotron-Labs-Cascade-3-30B-A3B-MLX-4bit",
+   "label": "MLX-4bit"
+  },
+  "native": {
+   "repo": "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
+   "label": "BF16"
+  }
+ },
+ "special_builds": [],
+ "drafts": {
+  "dflash": "leventct/Nemotron-Labs-Cascade-3-30B-A3B-DFlash2",
+  "dspark": null
+ },
+ "timestamps": {
+  "first_seen": "2026-12-21T10:22:41.295395+00:00",
+  "last_checked": "2026-12-21T10:22:41.295395+00:00",
+  "last_changed": "2026-12-21T10:22:41.295395+00:00"
+ },
+ "generated_at": "2026-12-21T10:22:46+00:00",
+ "sha": "b793989725d29b68"
+}
