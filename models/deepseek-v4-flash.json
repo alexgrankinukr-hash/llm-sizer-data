@@ -229,7 +229,7 @@
    "repo": "unsloth/DeepSeek-V4-Flash-GGUF",
    "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-GGUF",
    "format": "gguf",
-   "label": "UD-IQ4_XS",
+   "label": "UD-IQ4_NL",
    "bits": 3.79,
    "size_gb": 137.9,
    "size_bytes": 137903959808,
@@ -242,7 +242,7 @@
    "repo": "unsloth/DeepSeek-V4-Flash-GGUF",
    "url": "https://huggingface.co/unsloth/DeepSeek-V4-Flash-GGUF",
    "format": "gguf",
-   "label": "UD-IQ4_NL",
+   "label": "UD-IQ4_XS",
    "bits": 3.79,
    "size_gb": 137.9,
    "size_bytes": 137903959808,
@@ -485,9 +485,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:30:11.883557+00:00",
-  "last_checked": "2026-12-24T10:03:47.099104+00:00",
+  "last_checked": "2026-12-25T10:10:35.046852+00:00",
   "last_changed": "2026-09-02T20:30:11.883557+00:00"
  },
- "generated_at": "2026-12-24T10:04:00+00:00",
- "sha": "34b994490519ace5"
+ "generated_at": "2026-12-25T10:10:54+00:00",
+ "sha": "6fb91abcf3eb2055"
 }

@@ -437,7 +437,7 @@
    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "Q4_K",
    "bits": 4.63,
    "size_gb": 32.9,
    "size_bytes": 32897838496,
@@ -450,7 +450,7 @@
    "repo": "ggml-org/Qwen4-35B-A3B-GGUF",
    "url": "https://huggingface.co/ggml-org/Qwen4-35B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q4_K",
+   "label": "Q4_K_M",
    "bits": 4.63,
    "size_gb": 32.9,
    "size_bytes": 32897838496,
@@ -953,9 +953,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-24T10:03:16.537204+00:00",
+  "last_checked": "2026-12-25T10:09:59.784210+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-24T10:04:00+00:00",
- "sha": "18f510f7aa6aedb6"
+ "generated_at": "2026-12-25T10:10:54+00:00",
+ "sha": "bb7d8e021cff4b7a"
 }

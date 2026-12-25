@@ -223,7 +223,7 @@
    "repo": "bartowski/openai_gpt-oss-20b-GGUF",
    "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "IQ3_XXS",
    "bits": 4.42,
    "size_gb": 11.56,
    "size_bytes": 11559002176,
@@ -262,7 +262,7 @@
    "repo": "bartowski/openai_gpt-oss-20b-GGUF",
    "url": "https://huggingface.co/bartowski/openai_gpt-oss-20b-GGUF",
    "format": "gguf",
-   "label": "IQ3_XXS",
+   "label": "IQ3_XS",
    "bits": 4.42,
    "size_gb": 11.56,
    "size_bytes": 11559002176,
@@ -736,9 +736,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:29:30.926829+00:00",
-  "last_checked": "2026-12-24T10:03:38.091134+00:00",
+  "last_checked": "2026-12-25T10:10:26.056793+00:00",
   "last_changed": "2026-09-02T20:29:30.926829+00:00"
  },
- "generated_at": "2026-12-24T10:04:00+00:00",
- "sha": "bd78e41b729e41a0"
+ "generated_at": "2026-12-25T10:10:54+00:00",
+ "sha": "cf21f41af2e6a49f"
 }
