@@ -156,7 +156,7 @@
    "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "format": "gguf",
-   "label": "UD-IQ2_XXS",
+   "label": "UD-IQ1_M",
    "bits": 3.41,
    "size_gb": 52.68,
    "size_bytes": 52676904800,
@@ -169,7 +169,7 @@
    "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "format": "gguf",
-   "label": "UD-IQ1_M",
+   "label": "UD-IQ2_XXS",
    "bits": 3.41,
    "size_gb": 52.68,
    "size_bytes": 52676904800,
@@ -922,6 +922,6 @@
   "last_checked": "2026-12-27T10:01:34.926930+00:00",
   "last_changed": "2026-09-02T20:29:02.768696+00:00"
  },
- "generated_at": "2026-12-27T10:01:41+00:00",
- "sha": "8b7145617d1bf7a1"
+ "generated_at": "2026-12-27T16:46:26+00:00",
+ "sha": "744cd681b8ac2d0a"
 }

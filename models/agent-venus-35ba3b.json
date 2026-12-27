@@ -159,7 +159,7 @@
    "repo": "bartowski/Agent-Venus-35BA3B-GGUF",
    "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF",
    "format": "gguf",
-   "label": "Q3_K_S",
+   "label": "IQ3_XS",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618166432,
@@ -172,7 +172,7 @@
    "repo": "bartowski/Agent-Venus-35BA3B-GGUF",
    "url": "https://huggingface.co/bartowski/Agent-Venus-35BA3B-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "Q3_K_S",
    "bits": 4.03,
    "size_gb": 28.62,
    "size_bytes": 28618166432,
@@ -428,6 +428,6 @@
   "last_checked": "2026-12-26T09:41:46.474534+00:00",
   "last_changed": "2026-12-26T09:41:46.474534+00:00"
  },
- "generated_at": "2026-12-27T10:01:41+00:00",
- "sha": "cf07db2533aec554"
+ "generated_at": "2026-12-27T16:46:26+00:00",
+ "sha": "a0ce7c65dc2d68ff"
 }

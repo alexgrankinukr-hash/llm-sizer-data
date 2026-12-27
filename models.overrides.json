@@ -1,6 +1,6 @@
 {
   "schema": "llm-sizer/models.overrides v1 — hand-maintained facts the Hugging Face API cannot express. Reviewed on every change; applied after discovery, so these values win.",
-  "updated": "2026-12-22",
+  "updated": "2026-12-27",
   "featured": [
     {
       "id": "qwen4-35b-a3b",
@@ -192,9 +192,9 @@
       "rank": 27
     },
     {
-      "id": "glm-5.3",
-      "hf_repo": "zai-org/GLM-5.3",
-      "name": "GLM-5.3",
+      "id": "glm-5.4",
+      "hf_repo": "zai-org/GLM-5.4",
+      "name": "GLM-5.4",
       "tier": "frontier",
       "rank": 28
     },
@@ -241,6 +241,7 @@
     "mistralai/Devstral-Small-2-24B-Instruct-2512",
     "MiniMaxAI/MiniMax-M3",
     "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-BF16",
+    "zai-org/GLM-5.3",
     "zai-org/GLM-5.2",
     "moonshotai/Kimi-K2.6",
     "utter-project/EuroLLM-22B-Instruct-2512",
@@ -433,6 +434,20 @@
         "104B activated parameters of 2.8T, per the model card (the config-derived estimate was 112B)."
       ],
       "four_bit_native": true
+    },
+    "glm-5.4": {
+      "params_active": 54500000000,
+      "license_note": "GLM-5.4 License: use, changes and sale are allowed; a company that sells access to the model and has more than $1B in yearly revenue needs Z.ai's security review first.",
+      "builds": [
+        {"repo": "Xylolabs/GLM-5.4-MLX-4bit", "format": "mlx", "label": "MLX-4bit"},
+        {"repo": "Xylolabs/GLM-5.4-GGUF", "format": "gguf", "label": "GGUF"}
+      ],
+      "notes": [
+        "54.5B parameters read per generated token, counted from the shapes in the maker's own files: 40.3B in one run through the 78 layers, the output layer included, and 14.2B more because layers 27 to 54 run a second time. The model card gives no count.",
+        "The second run reads the context the first one stored and keeps only the last 128 tokens of its own, so the loop adds almost no memory (Z.ai's reference code, and llama.cpp's).",
+        "The writing speed on MLX is set by the first owners' runs, 26 and 27 December 2026 (12.7 tok/s at 8K on a 512 GB M5 Ultra). It includes what the first versions of the apps lose on the loop, so it may rise as they are tuned. Past 8K nobody has published a run: the slowdown shown is GLM-5.3's.",
+        "The GGUF and MLX files listed are Xylolabs' conversions of the original model; none of the usual publishers had one on 27 December 2026. Text only in llama.cpp (build b13688 or newer)."
+      ]
     },
     "glm-5.3": {
       "params_active": 40300000000,

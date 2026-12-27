@@ -1,0 +1,227 @@
+{
+ "schema": "llm-sizer/models v1",
+ "id": "glm-5.4",
+ "name": "GLM-5.4",
+ "provider": "zai-org",
+ "hf_repo": "zai-org/GLM-5.4",
+ "url": "https://huggingface.co/zai-org/GLM-5.4",
+ "variant": "instruct",
+ "released": "2026-12-01",
+ "params_total": 753985860610,
+ "params_active": 54500000000,
+ "params_active_source": "override",
+ "context_max": 1048576,
+ "native_bits": 8.0,
+ "license": {
+  "name": "other",
+  "url": null,
+  "commercial": null,
+  "note": "GLM-5.4 License: use, changes and sale are allowed; a company that sells access to the model and has more than $1B in yearly revenue needs Z.ai's security review first."
+ },
+ "tags": [
+  "transformers",
+  "safetensors",
+  "glm_loop",
+  "text-generation",
+  "conversational",
+  "en",
+  "zh",
+  "endpoints_compatible",
+  "mxfp8"
+ ],
+ "featured": true,
+ "tier": "frontier",
+ "rank": 28,
+ "gated": "false",
+ "status": "active",
+ "superseded_by": null,
+ "notes": [
+  "54.5B parameters read per generated token, counted from the shapes in the maker's own files: 40.3B in one run through the 78 layers, the output layer included, and 14.2B more because layers 27 to 54 run a second time. The model card gives no count.",
+  "The second run reads the context the first one stored and keeps only the last 128 tokens of its own, so the loop adds almost no memory (Z.ai's reference code, and llama.cpp's).",
+  "The writing speed on MLX is set by the first owners' runs, 26 and 27 December 2026 (12.7 tok/s at 8K on a 512 GB M5 Ultra). It includes what the first versions of the apps lose on the loop, so it may rise as they are tuned. Past 8K nobody has published a run: the slowdown shown is GLM-5.3's.",
+  "The GGUF and MLX files listed are Xylolabs' conversions of the original model; none of the usual publishers had one on 27 December 2026. Text only in llama.cpp (build b13688 or newer)."
+ ],
+ "four_bit_native": false,
+ "architecture": {
+  "model_type": "glm_loop_text",
+  "attention": "mla",
+  "layers": 78,
+  "kv_layers": 78,
+  "sliding_layers": 28,
+  "linear_layers": 0,
+  "kv_heads": 64,
+  "head_dim": 96,
+  "k_eq_v": false,
+  "kv_lora_rank": 512,
+  "rope_dim": 64,
+  "window_size": 128,
+  "full_bytes_per_token_8bit": 44928,
+  "sliding_bytes_per_token_8bit": 16128,
+  "linear_state_bytes": 0,
+  "hidden_size": 6144,
+  "experts_total": 256,
+  "experts_active": 8,
+  "experts_shared": 1,
+  "moe_intermediate": 2048,
+  "moe_layers": 103,
+  "accel_mtp": true,
+  "accel_dflash_repo": "RedHatAI/GLM-5.4-DFlash2",
+  "accel_dspark_repo": null,
+  "conventional_assumed": false,
+  "source": "config",
+  "config_sha": "05b16848839a02d1",
+  "notes": [
+   "looped: layers 26 to 53 run 2 times, 106 layer passes per token; later passes read the first pass's context and keep the last 128 tokens of their own"
+  ],
+  "kv_cache_gb_at_128k_8bit": 5.89
+ },
+ "quants": [
+  {
+   "repo": "Xylolabs/GLM-5.4-GGUF",
+   "url": "https://huggingface.co/Xylolabs/GLM-5.4-GGUF",
+   "format": "gguf",
+   "label": "IQ1_M",
+   "bits": 1.95,
+   "size_gb": 183.79,
+   "size_bytes": 183792941120,
+   "quantizer": "Xylolabs",
+   "file_count": 5,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "Xylolabs/GLM-5.4-GGUF",
+   "url": "https://huggingface.co/Xylolabs/GLM-5.4-GGUF",
+   "format": "gguf",
+   "label": "IQ2_S",
+   "bits": 2.47,
+   "size_gb": 232.87,
+   "size_bytes": 232866298080,
+   "quantizer": "Xylolabs",
+   "file_count": 6,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "Xylolabs/GLM-5.4-GGUF",
+   "url": "https://huggingface.co/Xylolabs/GLM-5.4-GGUF",
+   "format": "gguf",
+   "label": "IQ2_M",
+   "bits": 2.85,
+   "size_gb": 268.45,
+   "size_bytes": 268450773408,
+   "quantizer": "Xylolabs",
+   "file_count": 7,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "Xylolabs/GLM-5.4-GGUF",
+   "url": "https://huggingface.co/Xylolabs/GLM-5.4-GGUF",
+   "format": "gguf",
+   "label": "IQ3_S",
+   "bits": 3.51,
+   "size_gb": 331.09,
+   "size_bytes": 331086844480,
+   "quantizer": "Xylolabs",
+   "file_count": 8,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "Xylolabs/GLM-5.4-MLX-4bit",
+   "url": "https://huggingface.co/Xylolabs/GLM-5.4-MLX-4bit",
+   "format": "mlx",
+   "label": "MLX-4bit",
+   "bits": 4.48,
+   "size_gb": 422.21,
+   "size_bytes": 422213705340,
+   "quantizer": "Xylolabs",
+   "file_count": 80,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "Xylolabs/GLM-5.4-GGUF",
+   "url": "https://huggingface.co/Xylolabs/GLM-5.4-GGUF",
+   "format": "gguf",
+   "label": "Q4_K_M",
+   "bits": 4.54,
+   "size_gb": 427.59,
+   "size_bytes": 427591451488,
+   "quantizer": "Xylolabs",
+   "file_count": 10,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "zai-org/GLM-5.4-FP8",
+   "url": "https://huggingface.co/zai-org/GLM-5.4-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.03,
+   "size_gb": 756.95,
+   "size_bytes": 756945709348,
+   "quantizer": "official",
+   "file_count": 142,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "zai-org/GLM-5.4",
+   "url": "https://huggingface.co/zai-org/GLM-5.4",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.28,
+   "size_gb": 780.24,
+   "size_bytes": 780238652828,
+   "quantizer": "official",
+   "file_count": 282,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  },
+  {
+   "repo": "zai-org/GLM-5.4-BF16",
+   "url": "https://huggingface.co/zai-org/GLM-5.4-BF16",
+   "format": "safetensors",
+   "label": "BF16",
+   "bits": 16.0,
+   "size_gb": 1507.98,
+   "size_bytes": 1507980161084,
+   "quantizer": "official",
+   "file_count": 282,
+   "qat": false,
+   "first_seen": "2026-12-27"
+  }
+ ],
+ "reference": {
+  "q4": {
+   "repo": "Xylolabs/GLM-5.4-GGUF",
+   "label": "Q4_K_M"
+  },
+  "q8": {
+   "repo": "zai-org/GLM-5.4-FP8",
+   "label": "FP8"
+  },
+  "mlx4": {
+   "repo": "Xylolabs/GLM-5.4-MLX-4bit",
+   "label": "MLX-4bit"
+  },
+  "native": {
+   "repo": "zai-org/GLM-5.4",
+   "label": "FP8"
+  }
+ },
+ "special_builds": [],
+ "drafts": {
+  "dflash": "RedHatAI/GLM-5.4-DFlash2",
+  "dspark": null
+ },
+ "timestamps": {
+  "first_seen": "2026-12-27T16:46:24.058329+00:00",
+  "last_checked": "2026-12-27T16:46:24.058329+00:00",
+  "last_changed": "2026-12-27T16:46:24.058329+00:00"
+ },
+ "generated_at": "2026-12-27T16:46:26+00:00",
+ "sha": "29ba98ab332ec452"
+}
