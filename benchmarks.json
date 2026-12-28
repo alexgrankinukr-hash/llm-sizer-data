@@ -1,6 +1,6 @@
 {
  "schema": "LLM Sizer benchmarks.json v1 — one row per measured configuration; tg = decode tok/s, pp = prefill tok/s; weights_gb = loaded weight size for the quant (decimal GB); active_weights_gb = the active weights a mixture-of-experts model re-reads per token; runtime = llama.cpp-gguf | mlx | sglang (only llama.cpp-gguf rows calibrate); accel = none | mtp | dspark | dflash | dflash2; accel rows carry baseline_tg = the same setup without acceleration; optional build = runtime build or commit; optional context_tokens = tokens already in context when tg was measured (absent = short prompt); optional role = floor-fit marks rows added for the fixed-cost speed model (F16 / Q8_0 / other GPU bins of the 7B table): they enter the per-chip floor fit but not the legacy efficiency median, which stays on its 0.8 row set until the multiplier model is removed; rows with role = prefill carry a pp figure, params_active_b and arch_class only (community rows): they calibrate the prefill terms and enter no decode fit; prefill_depth_sweeps = pp512 at several context depths, one entry per published sweep; cluster_series = one entry per published multi-machine run, tokens per second by machine count in tg_by_nodes (prefill in pp_by_nodes where it was published) with the link, the split (layer | tensor), the runtime and the architecture class: these calibrate the cluster block only and enter no single-machine fit, and a series marked report_only has no one-machine point of its own runtime (or changes quant with the count), so it is quoted and never fitted; prefill rows may carry prompt_tokens (the prompt the rate was averaged over, read from an empty context; absent = a 512-token llama-bench or mlx_lm.benchmark row) and app (the runtime release); report_only rows are quoted checks the fit never uses; prefill_ladders = measured reading at several prompt lengths for one machine and build (points carry tok_s = prompt tokens ÷ time to first token, or wait_s), each point with its source: they fit how reading slows with the context already read (D0, per runtime) and, for MLX, the MLX factor",
- "data_as_of": "2026-10-14",
+ "data_as_of": "2026-12-27",
  "rows": [
   {
    "chip": "M1",
@@ -4574,6 +4574,162 @@
     }
    ],
    "note": "oMLX benchmark (mlx-community/Qwen4-35B-A3B-oQ4e-mtp, 35.22 GB) on a 32 GB 16-core M1 Pro; its writing rows are in validation.json; rechecked 2026-12-19. The rate does not fall from 8K to 64K, so the ladder fits no D0 of its own"
+  },
+  {
+   "chip": "M5 Ultra",
+   "gpu_cores": 80,
+   "memory_gb": 512,
+   "bandwidth_gbs": 1200,
+   "model": "GLM-5.3",
+   "model_id": "glm-5.3",
+   "params_active_b": 40.3,
+   "arch_class": "moe_latent",
+   "attention_layers": 78,
+   "layers": 78,
+   "runtime": "mlx",
+   "grade": "B",
+   "quant": "MLX-4bit",
+   "app": "oMLX 0.8.9",
+   "source": "https://omlx.ai/benchmarks/performance/c25txgub",
+   "date": "2026-12-23",
+   "points": [
+    {
+     "prompt_tokens": 8192,
+     "tok_s": 970.6
+    },
+    {
+     "prompt_tokens": 16384,
+     "tok_s": 929.8
+    },
+    {
+     "prompt_tokens": 32768,
+     "tok_s": 877.9
+    },
+    {
+     "prompt_tokens": 65536,
+     "tok_s": 800.8
+    },
+    {
+     "prompt_tokens": 131072,
+     "tok_s": 686.4
+    }
+   ],
+   "note": "oMLX community board, accelerations off, one session. Its 4K run read 714 tok/s, slower than every longer one, and is left out as a start-up effect"
+  },
+  {
+   "chip": "M3 Ultra",
+   "gpu_cores": 80,
+   "memory_gb": 512,
+   "bandwidth_gbs": 819,
+   "model": "GLM-5.3",
+   "model_id": "glm-5.3",
+   "params_active_b": 40.3,
+   "arch_class": "moe_latent",
+   "attention_layers": 78,
+   "layers": 78,
+   "runtime": "mlx",
+   "grade": "B",
+   "quant": "MLX-4bit",
+   "app": "oMLX 0.8.7, MTP on",
+   "source": "https://omlx.ai/benchmarks/performance/9p02efps",
+   "date": "2026-12-19",
+   "points": [
+    {
+     "prompt_tokens": 4096,
+     "tok_s": 226.3
+    },
+    {
+     "prompt_tokens": 8192,
+     "tok_s": 216.6
+    },
+    {
+     "prompt_tokens": 16384,
+     "tok_s": 212.1
+    },
+    {
+     "prompt_tokens": 32768,
+     "tok_s": 201.3
+    },
+    {
+     "prompt_tokens": 65536,
+     "tok_s": 181.7
+    }
+   ],
+   "note": "oMLX community board, one session with MTP on, which speeds up writing and not reading; no plain session of this model on this chip"
+  },
+  {
+   "chip": "M5 Ultra",
+   "gpu_cores": 80,
+   "memory_gb": 512,
+   "bandwidth_gbs": 1200,
+   "model": "GLM-5.2",
+   "model_id": "glm-5.2",
+   "params_active_b": 40.3,
+   "arch_class": "moe_latent",
+   "attention_layers": 78,
+   "layers": 78,
+   "runtime": "mlx",
+   "grade": "B",
+   "quant": "MLX-4bit",
+   "app": "oMLX 0.8.0",
+   "source": "https://omlx.ai/benchmarks/performance/zk8x2l2o",
+   "date": "2026-11-19",
+   "points": [
+    {
+     "prompt_tokens": 4096,
+     "tok_s": 696.6
+    },
+    {
+     "prompt_tokens": 8192,
+     "tok_s": 541.8
+    },
+    {
+     "prompt_tokens": 16384,
+     "tok_s": 518.6
+    },
+    {
+     "prompt_tokens": 32768,
+     "tok_s": 490.3
+    }
+   ],
+   "note": "oMLX community board, plain, one session"
+  },
+  {
+   "chip": "M3 Ultra",
+   "gpu_cores": 80,
+   "memory_gb": 512,
+   "bandwidth_gbs": 819,
+   "model": "GLM-5.2",
+   "model_id": "glm-5.2",
+   "params_active_b": 40.3,
+   "arch_class": "moe_latent",
+   "attention_layers": 78,
+   "layers": 78,
+   "runtime": "mlx",
+   "grade": "B",
+   "quant": "MLX-dynamic 2.56-bit",
+   "app": "oMLX 0.6.3",
+   "source": "https://omlx.ai/benchmarks/performance/0g34umqd",
+   "date": "2026-08-21",
+   "points": [
+    {
+     "prompt_tokens": 4096,
+     "tok_s": 213.2
+    },
+    {
+     "prompt_tokens": 8192,
+     "tok_s": 191.0
+    },
+    {
+     "prompt_tokens": 16384,
+     "tok_s": 177.6
+    },
+    {
+     "prompt_tokens": 32768,
+     "tok_s": 171.5
+    }
+   ],
+   "note": "oMLX community board, plain, one session"
   }
  ]
 }

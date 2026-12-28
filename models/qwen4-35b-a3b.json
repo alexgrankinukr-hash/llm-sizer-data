@@ -850,19 +850,6 @@
    "first_seen": "2026-12-05"
   },
   {
-   "repo": "Qwen/Qwen4-35B-A3B-FP8",
-   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
-   "format": "safetensors",
-   "label": "FP8",
-   "bits": 8.47,
-   "size_gb": 60.17,
-   "size_bytes": 60165780266,
-   "quantizer": "official",
-   "file_count": 33,
-   "qat": false,
-   "first_seen": "2026-12-10"
-  },
-  {
    "repo": "unsloth/Qwen4-35B-A3B-FP8",
    "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-FP8",
    "format": "safetensors",
@@ -874,6 +861,19 @@
    "file_count": 33,
    "qat": false,
    "first_seen": "2026-12-08"
+  },
+  {
+   "repo": "Qwen/Qwen4-35B-A3B-FP8",
+   "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.47,
+   "size_gb": 60.17,
+   "size_bytes": 60165780266,
+   "quantizer": "official",
+   "file_count": 33,
+   "qat": false,
+   "first_seen": "2026-12-10"
   },
   {
    "repo": "unsloth/Qwen4-35B-A3B-GGUF",
@@ -953,9 +953,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-05T11:44:11.023517+00:00",
-  "last_checked": "2026-12-27T10:00:48.603233+00:00",
+  "last_checked": "2026-12-28T11:08:05.996297+00:00",
   "last_changed": "2026-12-05T11:44:11.023517+00:00"
  },
- "generated_at": "2026-12-27T16:46:26+00:00",
- "sha": "501182c354d0ecf7"
+ "generated_at": "2026-12-28T11:09:12+00:00",
+ "sha": "cee82774916375f2"
 }

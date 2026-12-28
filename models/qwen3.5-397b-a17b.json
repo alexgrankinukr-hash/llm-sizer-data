@@ -475,7 +475,7 @@
    "repo": "unsloth/Qwen3.5-397B-A17B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen3.5-397B-A17B-GGUF",
    "format": "gguf",
-   "label": "UD-Q4_K_S",
+   "label": "Q4_K_S",
    "bits": 4.52,
    "size_gb": 227.99,
    "size_bytes": 227987503520,
@@ -488,7 +488,7 @@
    "repo": "unsloth/Qwen3.5-397B-A17B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen3.5-397B-A17B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_S",
+   "label": "UD-Q4_K_S",
    "bits": 4.52,
    "size_gb": 227.99,
    "size_bytes": 227987503520,
@@ -657,7 +657,7 @@
    "repo": "unsloth/Qwen3.5-397B-A17B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen3.5-397B-A17B-GGUF",
    "format": "gguf",
-   "label": "UD-Q5_K_S",
+   "label": "Q5_K_S",
    "bits": 5.48,
    "size_gb": 276.55,
    "size_bytes": 276552219168,
@@ -670,7 +670,7 @@
    "repo": "unsloth/Qwen3.5-397B-A17B-GGUF",
    "url": "https://huggingface.co/unsloth/Qwen3.5-397B-A17B-GGUF",
    "format": "gguf",
-   "label": "Q5_K_S",
+   "label": "UD-Q5_K_S",
    "bits": 5.48,
    "size_gb": 276.55,
    "size_bytes": 276552219168,
@@ -1017,9 +1017,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:23:29.683312+00:00",
-  "last_checked": "2026-12-27T10:00:44.158285+00:00",
+  "last_checked": "2026-12-28T11:08:00.880360+00:00",
   "last_changed": "2026-09-02T20:23:29.683312+00:00"
  },
- "generated_at": "2026-12-27T16:46:26+00:00",
- "sha": "2f095893da698954"
+ "generated_at": "2026-12-28T11:09:12+00:00",
+ "sha": "3d0cd3ae4d76df20"
 }
