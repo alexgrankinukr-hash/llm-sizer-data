@@ -60,7 +60,7 @@
   "moe_intermediate": null,
   "moe_layers": null,
   "accel_mtp": false,
-  "accel_dflash_repo": "kaisers/Muse-Glimmer-1.5-30B-DFlash2-MLX-4bit",
+  "accel_dflash_repo": "realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF",
   "accel_dspark_repo": null,
   "conventional_assumed": false,
   "source": "config",
@@ -714,14 +714,14 @@
  },
  "special_builds": [],
  "drafts": {
-  "dflash": "kaisers/Muse-Glimmer-1.5-30B-DFlash2-MLX-4bit",
+  "dflash": "realmistaking/Muse-Glimmer-1.5-30B-DFlash2-CompactVRAM-309MiB-563MiB-GGUF",
   "dspark": null
  },
  "timestamps": {
   "first_seen": "2026-12-20T09:13:54.116543+00:00",
-  "last_checked": "2026-12-28T11:08:17.822327+00:00",
+  "last_checked": "2026-12-29T10:43:28.507869+00:00",
   "last_changed": "2026-12-20T09:13:54.116543+00:00"
  },
- "generated_at": "2026-12-28T11:09:12+00:00",
- "sha": "84e13f15e001ac1b"
+ "generated_at": "2026-12-29T10:44:00+00:00",
+ "sha": "2aff7b4407f9d137"
 }

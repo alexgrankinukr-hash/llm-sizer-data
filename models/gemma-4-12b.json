@@ -957,19 +957,6 @@
    "first_seen": "2026-09-02"
   },
   {
-   "repo": "google/gemma-4-12B",
-   "url": "https://huggingface.co/google/gemma-4-12B",
-   "format": "safetensors",
-   "label": "BF16",
-   "bits": 16.0,
-   "size_gb": 23.92,
-   "size_bytes": 23919549408,
-   "quantizer": "official",
-   "file_count": 1,
-   "qat": false,
-   "first_seen": "2026-10-20"
-  },
-  {
    "repo": "google/gemma-4-12B-it",
    "url": "https://huggingface.co/google/gemma-4-12B-it",
    "format": "safetensors",
@@ -981,6 +968,19 @@
    "file_count": 1,
    "qat": false,
    "first_seen": "2026-09-02"
+  },
+  {
+   "repo": "google/gemma-4-12B",
+   "url": "https://huggingface.co/google/gemma-4-12B",
+   "format": "safetensors",
+   "label": "BF16",
+   "bits": 16.0,
+   "size_gb": 23.92,
+   "size_bytes": 23919549408,
+   "quantizer": "official",
+   "file_count": 1,
+   "qat": false,
+   "first_seen": "2026-10-20"
   }
  ],
  "reference": {
@@ -1008,9 +1008,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:25:23.565073+00:00",
-  "last_checked": "2026-12-28T11:08:12.594034+00:00",
+  "last_checked": "2026-12-29T10:43:24.523198+00:00",
   "last_changed": "2026-09-02T20:25:23.565073+00:00"
  },
- "generated_at": "2026-12-28T11:09:12+00:00",
- "sha": "52cadc8b9156487c"
+ "generated_at": "2026-12-29T10:44:00+00:00",
+ "sha": "b5dd5afa6ca5e597"
 }

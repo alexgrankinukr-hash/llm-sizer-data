@@ -418,7 +418,7 @@
    "repo": "unsloth/gpt-oss-120b-GGUF",
    "url": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF",
    "format": "gguf",
-   "label": "UD-Q6_K_XL",
+   "label": "Q6_K",
    "bits": 4.33,
    "size_gb": 63.28,
    "size_bytes": 63284496960,
@@ -431,7 +431,7 @@
    "repo": "unsloth/gpt-oss-120b-GGUF",
    "url": "https://huggingface.co/unsloth/gpt-oss-120b-GGUF",
    "format": "gguf",
-   "label": "Q6_K",
+   "label": "UD-Q6_K_XL",
    "bits": 4.33,
    "size_gb": 63.28,
    "size_bytes": 63284496960,
@@ -622,9 +622,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:29:11.269631+00:00",
-  "last_checked": "2026-12-28T11:08:32.036724+00:00",
+  "last_checked": "2026-12-29T10:43:39.142739+00:00",
   "last_changed": "2026-09-02T20:29:11.269631+00:00"
  },
- "generated_at": "2026-12-28T11:09:12+00:00",
- "sha": "c31150d68a13e5c8"
+ "generated_at": "2026-12-29T10:44:00+00:00",
+ "sha": "2159e5192d325755"
 }

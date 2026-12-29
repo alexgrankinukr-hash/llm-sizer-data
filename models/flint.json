@@ -61,7 +61,7 @@
   "moe_intermediate": 512,
   "moe_layers": 49,
   "accel_mtp": false,
-  "accel_dflash_repo": "incoai/Flint-DFlash2",
+  "accel_dflash_repo": "incoai/Flint-DFlash2-GGUF",
   "accel_dspark_repo": null,
   "conventional_assumed": true,
   "source": "config",
@@ -634,14 +634,14 @@
  },
  "special_builds": [],
  "drafts": {
-  "dflash": "incoai/Flint-DFlash2",
+  "dflash": "incoai/Flint-DFlash2-GGUF",
   "dspark": null
  },
  "timestamps": {
   "first_seen": "2026-10-24T08:02:05.423683+00:00",
-  "last_checked": "2026-12-28T11:08:07.257803+00:00",
+  "last_checked": "2026-12-29T10:43:20.619890+00:00",
   "last_changed": "2026-10-24T08:02:05.423683+00:00"
  },
- "generated_at": "2026-12-28T11:09:12+00:00",
- "sha": "0b45561167373ca9"
+ "generated_at": "2026-12-29T10:44:00+00:00",
+ "sha": "4546d1fc789969b5"
 }
