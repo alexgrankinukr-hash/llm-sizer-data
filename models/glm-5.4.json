@@ -94,19 +94,6 @@
    "repo": "Xylolabs/GLM-5.4-GGUF",
    "url": "https://huggingface.co/Xylolabs/GLM-5.4-GGUF",
    "format": "gguf",
-   "label": "IQ2_S",
-   "bits": 2.47,
-   "size_gb": 232.87,
-   "size_bytes": 232866298080,
-   "quantizer": "Xylolabs",
-   "file_count": 6,
-   "qat": false,
-   "first_seen": "2026-12-27"
-  },
-  {
-   "repo": "Xylolabs/GLM-5.4-GGUF",
-   "url": "https://huggingface.co/Xylolabs/GLM-5.4-GGUF",
-   "format": "gguf",
    "label": "IQ2_M",
    "bits": 2.85,
    "size_gb": 268.45,
@@ -220,9 +207,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-27T16:46:24.058329+00:00",
-  "last_checked": "2026-12-29T10:43:45.018051+00:00",
+  "last_checked": "2026-12-30T10:30:48.744560+00:00",
   "last_changed": "2026-12-27T16:46:24.058329+00:00"
  },
- "generated_at": "2026-12-29T10:44:00+00:00",
- "sha": "eacab213eb7a6ba1"
+ "generated_at": "2026-12-30T10:31:02+00:00",
+ "sha": "23c12a18fcb04da1"
 }
