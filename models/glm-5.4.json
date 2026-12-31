@@ -23,6 +23,7 @@
   "safetensors",
   "glm_loop",
   "text-generation",
+  "image-text-to-text",
   "conversational",
   "en",
   "zh",
@@ -207,9 +208,9 @@
  },
  "timestamps": {
   "first_seen": "2026-12-27T16:46:24.058329+00:00",
-  "last_checked": "2026-12-30T10:30:48.744560+00:00",
+  "last_checked": "2026-12-31T10:30:44.985609+00:00",
   "last_changed": "2026-12-27T16:46:24.058329+00:00"
  },
- "generated_at": "2026-12-30T10:31:02+00:00",
- "sha": "23c12a18fcb04da1"
+ "generated_at": "2026-12-31T10:31:02+00:00",
+ "sha": "55043740f6ee21cc"
 }
