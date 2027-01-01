@@ -1,0 +1,114 @@
+{
+ "schema": "llm-sizer/models v1",
+ "id": "minicpm-o-5-5",
+ "name": "MiniCPM-o-5_5",
+ "provider": "openbmb",
+ "hf_repo": "openbmb/MiniCPM-o-5_5",
+ "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+ "variant": "instruct",
+ "released": "2026-12-28",
+ "params_total": 35944829138,
+ "params_active": 4162224128,
+ "params_active_source": "estimated",
+ "context_max": 262144,
+ "native_bits": 16.0,
+ "license": {
+  "name": "apache-2.0",
+  "url": null,
+  "commercial": true,
+  "note": null
+ },
+ "tags": [
+  "transformers",
+  "onnx",
+  "safetensors",
+  "minicpmo",
+  "feature-extraction",
+  "minicpm-o",
+  "minicpm-v",
+  "multimodal",
+  "full-duplex",
+  "omni-agent",
+  "any-to-any",
+  "custom_code",
+  "en",
+  "zh"
+ ],
+ "featured": false,
+ "tier": null,
+ "rank": null,
+ "gated": "false",
+ "status": "active",
+ "superseded_by": null,
+ "notes": [
+  "architecture read from config, but the model family is unfamiliar — treat cache math as approximate"
+ ],
+ "four_bit_native": false,
+ "architecture": {
+  "model_type": "minicpmo",
+  "attention": "gqa",
+  "layers": 40,
+  "kv_layers": 10,
+  "sliding_layers": 0,
+  "linear_layers": 30,
+  "kv_heads": 2,
+  "head_dim": 256,
+  "k_eq_v": false,
+  "kv_lora_rank": null,
+  "rope_dim": null,
+  "window_size": null,
+  "full_bytes_per_token_8bit": 10240,
+  "sliding_bytes_per_token_8bit": 0,
+  "linear_state_bytes": 31457280,
+  "hidden_size": 2048,
+  "experts_total": 256,
+  "experts_active": 8,
+  "experts_shared": 1,
+  "moe_intermediate": 512,
+  "moe_layers": 40,
+  "accel_mtp": true,
+  "accel_dflash_repo": null,
+  "accel_dspark_repo": "oneiron-dev/MiniCPM-o-5_5-DSpark-GGUF",
+  "conventional_assumed": true,
+  "source": "config",
+  "config_sha": "6dd98b993436570d",
+  "notes": [],
+  "kv_cache_gb_at_128k_8bit": 1.37
+ },
+ "quants": [
+  {
+   "repo": "openbmb/MiniCPM-o-5_5",
+   "url": "https://huggingface.co/openbmb/MiniCPM-o-5_5",
+   "format": "safetensors",
+   "label": "BF16",
+   "bits": 16.0,
+   "size_gb": 71.89,
+   "size_bytes": 71889859420,
+   "quantizer": "official",
+   "file_count": 16,
+   "qat": false,
+   "first_seen": "2027-01-01"
+  }
+ ],
+ "reference": {
+  "q4": null,
+  "q8": null,
+  "mlx4": null,
+  "native": {
+   "repo": "openbmb/MiniCPM-o-5_5",
+   "label": "BF16"
+  }
+ },
+ "special_builds": [],
+ "drafts": {
+  "dflash": null,
+  "dspark": "oneiron-dev/MiniCPM-o-5_5-DSpark-GGUF"
+ },
+ "timestamps": {
+  "first_seen": "2027-01-01T10:53:55.517861+00:00",
+  "last_checked": "2027-01-01T10:53:55.517861+00:00",
+  "last_changed": "2027-01-01T10:53:55.517861+00:00"
+ },
+ "generated_at": "2027-01-01T10:53:59+00:00",
+ "sha": "f164429fbd0986b2"
+}
