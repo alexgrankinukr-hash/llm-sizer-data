@@ -257,7 +257,8 @@
     "deepseek-ai/DeepSeek-V4.1-Flash-1017",
     "deepseek-ai/DeepSeek-V4.1-Flash",
     "nvidia/Nemotron-Labs-Cascade-3-30B-A3B",
-    "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16"
+    "nvidia/NVIDIA-Nemotron-3-Nano-30B-A3B-BF16",
+    "openbmb/MiniCPM-o-5_5"
   ],
   "models": {
     "qwen4-35b-a3b": {
@@ -560,6 +561,23 @@
       "notes": [
         "16B parameters active while writing, per DeepSeek's V4.1 Flash card; the tensor table gives 16.1B (the config-derived estimate was 25.2B, a floor of 2 % of a file that is a quarter lookup table). While reading, engines that support it use 8B; the reading estimate does not count on that.",
         "4 of the 40 layers store the context and the others read it: 1,600 bytes per token at 8-bit, in line with the 890 at 4-bit on DeepSeek's card."
+      ]
+    },
+    "minicpm-o-5-5": {
+      "name": "MiniCPM-o 5.5",
+      "params_active": 3000000000,
+      "architecture": {
+        "accel_mtp": false
+      },
+      "builds": [
+        {"repo": "openbmb/MiniCPM-o-5_5-gguf", "format": "gguf", "label": "GGUF", "file_prefix": "MiniCPM-o-5_5-"},
+        {"repo": "bartowski/MiniCPM-o-5_5-GGUF", "format": "gguf", "label": "GGUF"}
+      ],
+      "notes": [
+        "A voice model you can talk to and interrupt. Only its language part is counted here: in OpenBMB's own files the hearing, vision and speech parts add about 3.5 GB in memory for a live call, which also needs OpenBMB's own version of llama.cpp (llama.cpp-omni).",
+        "35B parameters with 3B active, per the model card; counted from the model's tensors, 2.95B are read per generated token, the output layer included. The language part has the layers of Qwen 3.5 and 3.6 35B-A3B: 10 of 40 keep a cache that grows with the context.",
+        "The config names a prediction head (MTP), but the published files hold no weights for one, so no MTP speed-up is offered.",
+        "OpenBMB's repository has two files for each size. The ones starting with LCO- are repacked for llama.cpp-omni and are left out. No MLX file is listed: the first ones need an unreleased branch of mlx-vlm (2 January 2027)."
       ]
     }
   }

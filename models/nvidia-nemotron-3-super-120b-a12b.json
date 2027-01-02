@@ -156,7 +156,7 @@
    "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "format": "gguf",
-   "label": "UD-IQ1_M",
+   "label": "UD-IQ2_XXS",
    "bits": 3.41,
    "size_gb": 52.68,
    "size_bytes": 52676904800,
@@ -169,7 +169,7 @@
    "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "format": "gguf",
-   "label": "UD-IQ2_XXS",
+   "label": "UD-IQ1_M",
    "bits": 3.41,
    "size_gb": 52.68,
    "size_bytes": 52676904800,
@@ -338,7 +338,7 @@
    "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "format": "gguf",
-   "label": "UD-IQ4_XS",
+   "label": "UD-IQ4_NL",
    "bits": 4.17,
    "size_gb": 64.48,
    "size_bytes": 64484689760,
@@ -351,7 +351,7 @@
    "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-GGUF",
    "format": "gguf",
-   "label": "UD-IQ4_NL",
+   "label": "UD-IQ4_XS",
    "bits": 4.17,
    "size_gb": 64.48,
    "size_bytes": 64484689760,
@@ -790,19 +790,6 @@
    "first_seen": "2026-09-02"
   },
   {
-   "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
-   "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
-   "format": "safetensors",
-   "label": "FP8",
-   "bits": 8.31,
-   "size_gb": 128.35,
-   "size_bytes": 128350001680,
-   "quantizer": "unsloth",
-   "file_count": 26,
-   "qat": false,
-   "first_seen": "2026-09-02"
-  },
-  {
    "repo": "nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
    "url": "https://huggingface.co/nvidia/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
    "format": "safetensors",
@@ -811,6 +798,19 @@
    "size_gb": 128.35,
    "size_bytes": 128350001680,
    "quantizer": "official",
+   "file_count": 26,
+   "qat": false,
+   "first_seen": "2026-09-02"
+  },
+  {
+   "repo": "unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+   "url": "https://huggingface.co/unsloth/NVIDIA-Nemotron-3-Super-120B-A12B-FP8",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.31,
+   "size_gb": 128.35,
+   "size_bytes": 128350001680,
+   "quantizer": "unsloth",
    "file_count": 26,
    "qat": false,
    "first_seen": "2026-09-02"
@@ -922,6 +922,6 @@
   "last_checked": "2027-01-02T10:25:31.039821+00:00",
   "last_changed": "2026-09-02T20:29:02.768696+00:00"
  },
- "generated_at": "2027-01-02T10:25:38+00:00",
- "sha": "807b4217b8f0203c"
+ "generated_at": "2027-01-02T11:40:19+00:00",
+ "sha": "44788d3ee2ff84da"
 }

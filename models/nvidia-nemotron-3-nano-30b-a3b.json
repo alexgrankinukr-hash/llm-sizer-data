@@ -107,8 +107,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "repo": "mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-MLX-4Bit",
-   "url": "https://huggingface.co/mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-MLX-4Bit",
+   "repo": "mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-4bit",
+   "url": "https://huggingface.co/mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-4bit",
    "format": "mlx",
    "label": "MLX-4bit",
    "bits": 4.5,
@@ -120,8 +120,8 @@
    "first_seen": "2026-12-22"
   },
   {
-   "repo": "mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-4bit",
-   "url": "https://huggingface.co/mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-4bit",
+   "repo": "mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-MLX-4Bit",
+   "url": "https://huggingface.co/mlx-community/NVIDIA-Nemotron-3-Nano-30B-A3B-MLX-4Bit",
    "format": "mlx",
    "label": "MLX-4bit",
    "bits": 4.5,
@@ -578,7 +578,7 @@
    "repo": "bartowski/nvidia_Nemotron-3-Nano-30B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/nvidia_Nemotron-3-Nano-30B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q6_K_L",
+   "label": "Q6_K",
    "bits": 8.47,
    "size_gb": 33.43,
    "size_bytes": 33433338080,
@@ -591,7 +591,7 @@
    "repo": "bartowski/nvidia_Nemotron-3-Nano-30B-A3B-GGUF",
    "url": "https://huggingface.co/bartowski/nvidia_Nemotron-3-Nano-30B-A3B-GGUF",
    "format": "gguf",
-   "label": "Q6_K",
+   "label": "Q6_K_L",
    "bits": 8.47,
    "size_gb": 33.43,
    "size_bytes": 33433338080,
@@ -772,6 +772,6 @@
   "last_checked": "2027-01-02T10:25:29.791754+00:00",
   "last_changed": "2026-09-03T07:56:40.171977+00:00"
  },
- "generated_at": "2027-01-02T10:25:38+00:00",
- "sha": "51f3c31b210ce4da"
+ "generated_at": "2027-01-02T11:40:19+00:00",
+ "sha": "fee873d04d594e94"
 }

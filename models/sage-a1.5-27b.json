@@ -258,7 +258,7 @@
    "repo": "bartowski/InternScience_Sage-A1.5-27B-GGUF",
    "url": "https://huggingface.co/bartowski/InternScience_Sage-A1.5-27B-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "IQ4_NL",
    "bits": 5.0,
    "size_gb": 17.38,
    "size_bytes": 17376833728,
@@ -271,7 +271,7 @@
    "repo": "bartowski/InternScience_Sage-A1.5-27B-GGUF",
    "url": "https://huggingface.co/bartowski/InternScience_Sage-A1.5-27B-GGUF",
    "format": "gguf",
-   "label": "IQ4_NL",
+   "label": "Q4_K_M",
    "bits": 5.0,
    "size_gb": 17.38,
    "size_bytes": 17376833728,
@@ -436,6 +436,6 @@
   "last_checked": "2026-12-28T11:08:42.106838+00:00",
   "last_changed": "2026-12-28T11:08:42.106838+00:00"
  },
- "generated_at": "2027-01-02T10:25:38+00:00",
- "sha": "dee8f4ab54c3ae26"
+ "generated_at": "2027-01-02T11:40:19+00:00",
+ "sha": "db682b1077c80f3e"
 }
