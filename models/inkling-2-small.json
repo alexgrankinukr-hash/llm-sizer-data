@@ -66,7 +66,7 @@
   "moe_intermediate": 2304,
   "moe_layers": 48,
   "accel_mtp": false,
-  "accel_dflash_repo": null,
+  "accel_dflash_repo": "RedHatAI/Inkling-2-Small-DFlash2",
   "accel_dspark_repo": "smalinin/Inkling-2-Small-dspark-GGUF",
   "conventional_assumed": false,
   "source": "config",
@@ -380,7 +380,7 @@
    "repo": "bartowski/Inkling-2-Small-GGUF",
    "url": "https://huggingface.co/bartowski/Inkling-2-Small-GGUF",
    "format": "gguf",
-   "label": "Q4_K_M",
+   "label": "IQ4_NL",
    "bits": 4.97,
    "size_gb": 368.98,
    "size_bytes": 368981566496,
@@ -393,7 +393,7 @@
    "repo": "bartowski/Inkling-2-Small-GGUF",
    "url": "https://huggingface.co/bartowski/Inkling-2-Small-GGUF",
    "format": "gguf",
-   "label": "IQ4_NL",
+   "label": "Q4_K_M",
    "bits": 4.97,
    "size_gb": 368.98,
    "size_bytes": 368981566496,
@@ -566,14 +566,14 @@
  },
  "special_builds": [],
  "drafts": {
-  "dflash": null,
+  "dflash": "RedHatAI/Inkling-2-Small-DFlash2",
   "dspark": "smalinin/Inkling-2-Small-dspark-GGUF"
  },
  "timestamps": {
   "first_seen": "2026-11-13T10:48:35.930446+00:00",
-  "last_checked": "2027-01-01T10:53:40.053855+00:00",
+  "last_checked": "2027-01-02T10:08:36.572847+00:00",
   "last_changed": "2026-12-31T10:30:42.562472+00:00"
  },
- "generated_at": "2027-01-01T10:53:59+00:00",
- "sha": "4c02b5e4173f01ce"
+ "generated_at": "2027-01-02T10:08:54+00:00",
+ "sha": "e8e50f9b851eb034"
 }
