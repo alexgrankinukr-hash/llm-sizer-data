@@ -31,7 +31,7 @@
  ],
  "featured": true,
  "tier": "studio",
- "rank": 12,
+ "rank": 13,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
@@ -1072,9 +1072,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:26:35.130576+00:00",
-  "last_checked": "2027-01-02T10:08:19.710739+00:00",
+  "last_checked": "2027-01-02T10:24:54.772638+00:00",
   "last_changed": "2026-10-21T08:27:24.074180+00:00"
  },
- "generated_at": "2027-01-02T10:08:54+00:00",
- "sha": "458272f000d23bd2"
+ "generated_at": "2027-01-02T10:25:38+00:00",
+ "sha": "850ed33cf72e2b0d"
 }

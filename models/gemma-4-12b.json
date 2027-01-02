@@ -30,7 +30,7 @@
  ],
  "featured": true,
  "tier": "laptop",
- "rank": 5,
+ "rank": 6,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
@@ -1008,9 +1008,9 @@
  },
  "timestamps": {
   "first_seen": "2026-09-02T20:25:23.565073+00:00",
-  "last_checked": "2027-01-02T10:08:17.613488+00:00",
+  "last_checked": "2027-01-02T10:24:52.478833+00:00",
   "last_changed": "2026-09-02T20:25:23.565073+00:00"
  },
- "generated_at": "2027-01-02T10:08:54+00:00",
- "sha": "73a5e6573b8cb488"
+ "generated_at": "2027-01-02T10:25:38+00:00",
+ "sha": "1d3bc291dd93c0a7"
 }

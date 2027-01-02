@@ -33,7 +33,7 @@
  ],
  "featured": true,
  "tier": "frontier",
- "rank": 27,
+ "rank": 28,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
@@ -250,7 +250,7 @@
    "repo": "bartowski/Inkling-2-Small-GGUF",
    "url": "https://huggingface.co/bartowski/Inkling-2-Small-GGUF",
    "format": "gguf",
-   "label": "IQ3_XS",
+   "label": "Q3_K_S",
    "bits": 3.57,
    "size_gb": 265.02,
    "size_bytes": 265021547200,
@@ -263,7 +263,7 @@
    "repo": "bartowski/Inkling-2-Small-GGUF",
    "url": "https://huggingface.co/bartowski/Inkling-2-Small-GGUF",
    "format": "gguf",
-   "label": "Q3_K_S",
+   "label": "IQ3_XS",
    "bits": 3.57,
    "size_gb": 265.02,
    "size_bytes": 265021547200,
@@ -571,9 +571,9 @@
  },
  "timestamps": {
   "first_seen": "2026-11-13T10:48:35.930446+00:00",
-  "last_checked": "2027-01-02T10:08:36.572847+00:00",
+  "last_checked": "2027-01-02T10:25:14.399974+00:00",
   "last_changed": "2026-12-31T10:30:42.562472+00:00"
  },
- "generated_at": "2027-01-02T10:08:54+00:00",
- "sha": "e8e50f9b851eb034"
+ "generated_at": "2027-01-02T10:25:38+00:00",
+ "sha": "a208c9cf87d0d120"
 }

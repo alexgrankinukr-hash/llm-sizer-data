@@ -52,7 +52,7 @@
  ],
  "featured": true,
  "tier": "frontier",
- "rank": 30,
+ "rank": 31,
  "gated": "false",
  "status": "active",
  "superseded_by": null,
@@ -250,19 +250,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "repo": "mistralai/Mistral-Large-4-1T-A52B-NVFP4",
-   "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4",
-   "format": "safetensors",
-   "label": "NVFP4",
-   "bits": 4.88,
-   "size_gb": 610.04,
-   "size_bytes": 610042251312,
-   "quantizer": "official",
-   "file_count": 32,
-   "qat": false,
-   "first_seen": "2026-11-29"
-  },
-  {
    "repo": "unsloth/Mistral-Large-4-1T-A52B-NVFP4",
    "url": "https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-NVFP4",
    "format": "safetensors",
@@ -271,6 +258,19 @@
    "size_gb": 610.04,
    "size_bytes": 610042251312,
    "quantizer": "unsloth",
+   "file_count": 32,
+   "qat": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "repo": "mistralai/Mistral-Large-4-1T-A52B-NVFP4",
+   "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B-NVFP4",
+   "format": "safetensors",
+   "label": "NVFP4",
+   "bits": 4.88,
+   "size_gb": 610.04,
+   "size_bytes": 610042251312,
+   "quantizer": "official",
    "file_count": 32,
    "qat": false,
    "first_seen": "2026-11-29"
@@ -315,19 +315,6 @@
    "first_seen": "2026-11-29"
   },
   {
-   "repo": "mistralai/Mistral-Large-4-1T-A52B",
-   "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
-   "format": "safetensors",
-   "label": "FP8",
-   "bits": 8.48,
-   "size_gb": 1060.55,
-   "size_bytes": 1060554587912,
-   "quantizer": "official",
-   "file_count": 54,
-   "qat": false,
-   "first_seen": "2026-11-29"
-  },
-  {
    "repo": "unsloth/Mistral-Large-4-1T-A52B-FP8",
    "url": "https://huggingface.co/unsloth/Mistral-Large-4-1T-A52B-FP8",
    "format": "safetensors",
@@ -336,6 +323,19 @@
    "size_gb": 1060.55,
    "size_bytes": 1060554587912,
    "quantizer": "unsloth",
+   "file_count": 54,
+   "qat": false,
+   "first_seen": "2026-11-29"
+  },
+  {
+   "repo": "mistralai/Mistral-Large-4-1T-A52B",
+   "url": "https://huggingface.co/mistralai/Mistral-Large-4-1T-A52B",
+   "format": "safetensors",
+   "label": "FP8",
+   "bits": 8.48,
+   "size_gb": 1060.55,
+   "size_bytes": 1060554587912,
+   "quantizer": "official",
    "file_count": 54,
    "qat": false,
    "first_seen": "2026-11-29"
@@ -418,9 +418,9 @@
  },
  "timestamps": {
   "first_seen": "2026-11-29T21:55:59.554879+00:00",
-  "last_checked": "2027-01-02T10:08:22.791304+00:00",
+  "last_checked": "2027-01-02T10:24:58.193475+00:00",
   "last_changed": "2026-11-29T21:55:59.554879+00:00"
  },
- "generated_at": "2027-01-02T10:08:54+00:00",
- "sha": "c8a608469ab2bd49"
+ "generated_at": "2027-01-02T10:25:38+00:00",
+ "sha": "e41f6e1c1cc8e6f6"
 }
